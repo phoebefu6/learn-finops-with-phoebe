@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 2 of 6. Give every line of a data and AI bill an owner, choose a rule for the shared costs, and show each team its part without blame.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Who spends what? - learn finops with phoebe">
+<meta property="og:description" content="Session 2 of 6. Give every line of a data and AI bill an owner, choose a rule for the shared costs, and show each team its part without blame.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-finops-with-phoebe/courses/a2-who-spends-what.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-finops-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Who spends what? - learn finops with phoebe">
+<meta name="twitter:description" content="Session 2 of 6. Give every line of a data and AI bill an owner, choose a rule for the shared costs, and show each team its part without blame.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-finops-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Session 2 · Who spends what? - learn finops with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-finops-with-phoebe</a> / Session 2 of 6</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">FinOps for Data &amp; AI Leaders · Session 2 of 6</div>
+    <h1>Who <span class="accent">spends what?</span></h1>
+    <p class="sub">You know what the bill is for. Now somebody must look after each part of it. A cost without an owner grows, because nobody feels that it is theirs. Today you put names on the bill. You also choose how to divide the part that everybody uses, and you show each team its own page.</p>
+    <div class="chip-row">
+      <span class="chip level">🟢 Foundational</span>
+      <span class="chip audience">Leaders who share one data bill with other teams</span>
+      <span class="chip audience">No code needed</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · Tags, shared costs, the report</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: your showback report</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">In session 1 you made a bill map, and you marked what nobody could explain. Now you find the owners. The example is still <strong>Pellow Kitchens, a constructed meal-kit company</strong>. Its bill for November 2026 is $29,046. Four teams use what is on it: Operations, Marketing, Customer care and Data. The company, its bill and its teams are made up. The AI prices behind the bill are real, read on 17 December 2026. A warehouse is the place where data is stored and questioned, and you pay for the time it runs.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> A showback report: one page for one team, with its own cost, its part of the shared cost, what it got for the money, and one question. Showback means that a team sees its cost, but does not pay it from its own budget.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers tags</span>
+      <h2>A cost without a name belongs to nobody</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">A tag is a label that you attach to a thing in the cloud. It says who owns it. The supplier cannot know this, so it cannot fill it in for you. At Pellow, five things have no tag. Together they cost $9,530 in November.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 358" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Five objects without an owner. The test warehouse for 4,320 dollars and the stock refresh for 2,160 now have a label with a team name. The unknown machine for 1,440, the old copies for 1,035 and the audit logs for 575 have an empty label. The cost without an owner falls from 9,530 dollars to 3,050 with two labels, and to zero with five.">
+        <defs>
+          <filter id="a2aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a2aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a2aB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a2aH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a2aL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a2aN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a2aR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a2aS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a2aSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M64 59 L64 111 C64 123 128 123 128 111 L128 59 Z" fill="#A9DDF3"/><ellipse cx="96.0" cy="59" rx="32.0" ry="9" fill="#FFFFFF"/>
+          <path d="M96 128 C96 146 74 138 69 149" fill="none"/>
+          <path d="M56 149 L69 136 L152 136 L152 162 L69 162 Z" fill="#A9DDF3"/>
+          <circle cx="69" cy="149" r="3" fill="#FFFFFF"/>
+          <g transform="translate(234 48) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#A9DDF3"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M269 112 C269 142 244 134 237 149" fill="none"/>
+          <path d="M224 149 L237 136 L320 136 L320 162 L237 162 Z" fill="#A9DDF3"/>
+          <circle cx="237" cy="149" r="3" fill="#FFFFFF"/>
+          <rect x="404" y="62" width="76" height="50" rx="3" fill="#CDE8D6"/><circle cx="412" cy="70" r="2"/><circle cx="412" cy="104" r="2"/><circle cx="472" cy="70" r="2"/><circle cx="472" cy="104" r="2"/>
+          <path d="M442 118 C442 144 412 136 405 149" fill="none" stroke-dasharray="6 5"/>
+          <path d="M392 149 L405 136 L488 136 L488 162 L405 162 Z" fill="#FFFFFF" stroke-dasharray="6 5"/>
+          <circle cx="405" cy="149" r="3" fill="#FFFFFF"/>
+          <path d="M568 71 L568 107 C568 119 614 119 614 107 L614 71 Z" fill="#CDE8D6"/><ellipse cx="591.0" cy="71" rx="23.0" ry="9" fill="#FFFFFF"/>
+          <path d="M606 81 L606 109 C606 121 652 121 652 109 L652 81 Z" fill="#CDE8D6"/><ellipse cx="629.0" cy="81" rx="23.0" ry="9" fill="#FFFFFF"/>
+          <path d="M608 126 C608 144 580 138 573 149" fill="none" stroke-dasharray="6 5"/>
+          <path d="M560 149 L573 136 L656 136 L656 162 L573 162 Z" fill="#FFFFFF" stroke-dasharray="6 5"/>
+          <circle cx="573" cy="149" r="3" fill="#FFFFFF"/>
+          <path d="M746 46 L790 46 L806 62 L806 120 L746 120 Z" fill="#CDE8D6"/><path d="M790 46 L790 62 L806 62"/><path d="M758 76 L794 76" stroke="#47594E" stroke-width="1.4"/><path d="M758 89 L780 89" stroke="#47594E" stroke-width="1.4"/><path d="M758 102 L794 102" stroke="#47594E" stroke-width="1.4"/>
+          <path d="M776 126 C776 144 748 138 741 149" fill="none" stroke-dasharray="6 5"/>
+          <path d="M728 149 L741 136 L824 136 L824 162 L741 162 Z" fill="#FFFFFF" stroke-dasharray="6 5"/>
+          <circle cx="741" cy="149" r="3" fill="#FFFFFF"/>
+          <path d="M30 222 L850 222" fill="none"/>
+          <rect x="184" y="262" width="500" height="22" rx="6" fill="#FEF2F2"/>
+          <rect x="184" y="292" width="160" height="22" rx="6" fill="#A9DDF3"/>
+        </g>
+        <text class="a2aH" x="30" y="28">FIVE THINGS WITHOUT AN OWNER. THE TWO LARGEST GET A LABEL FIRST</text>
+        <text class="a2aB" x="112" y="153" text-anchor="middle">Data</text>
+        <text class="a2aL" x="104" y="186" text-anchor="middle">Test warehouse</text>
+        <text class="a2aB" x="104" y="204" text-anchor="middle">$4,320</text>
+        <text class="a2aB" x="280" y="153" text-anchor="middle">Operations</text>
+        <text class="a2aL" x="272" y="186" text-anchor="middle">Stock refresh</text>
+        <text class="a2aB" x="272" y="204" text-anchor="middle">$2,160</text>
+        <text class="a2aS" x="448" y="153" text-anchor="middle">no name</text>
+        <text class="a2aL" x="440" y="186" text-anchor="middle">Unknown machine</text>
+        <text class="a2aL" x="440" y="204" text-anchor="middle">$1,440</text>
+        <text class="a2aS" x="616" y="153" text-anchor="middle">no name</text>
+        <text class="a2aL" x="608" y="186" text-anchor="middle">Old copies</text>
+        <text class="a2aL" x="608" y="204" text-anchor="middle">$1,035</text>
+        <text class="a2aS" x="784" y="153" text-anchor="middle">no name</text>
+        <text class="a2aL" x="776" y="186" text-anchor="middle">Audit logs</text>
+        <text class="a2aL" x="776" y="204" text-anchor="middle">$575</text>
+        <text class="a2aH" x="30" y="248">COST WITHOUT AN OWNER, NOVEMBER</text>
+        <text class="a2aL" x="170" y="277" text-anchor="end">Today</text>
+        <text class="a2aR" x="694" y="277">$9,530, or 33% of the bill</text>
+        <text class="a2aL" x="170" y="307" text-anchor="end">With two labels</text>
+        <text class="a2aB" x="354" y="307">$3,050, or 11%</text>
+        <text class="a2aN" x="30" y="344">Constructed bill. With all five labels, the last bar is gone.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - two labels give an owner to two thirds of the nameless money</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>Start with the largest one<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>In June, $2,137 had no owner. That was 15% of the bill. In November it was $9,530, or 33%. Nobody decided this. Old things kept growing, and a new one was started without a tag.</p><p>Do not try to label everything in one week. Sort the nameless lines by amount, and begin at the top:</p><table class="clean">
+          <thead><tr><th>Step</th><th>Without an owner</th></tr></thead>
+          <tbody>
+            <tr><td>Today</td><td>$9,530</td></tr>
+            <tr><td>After a tag on the test warehouse</td><td>$5,210</td></tr>
+            <tr><td>After a tag on the stock refresh</td><td>$3,050</td></tr>
+            <tr><td>After the other three</td><td>$0</td></tr>
+          </tbody>
+        </table><p>If a line has no clear owner, ask who would complain if it stopped. If nobody would, write that down too. You will use it in session 4.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Keep the list of tags short<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Some companies ask for 20 tags on each thing. People then fill in the first few and guess the others. Three are enough to start:</p><table class="clean">
+          <thead><tr><th>Tag</th><th>Example</th><th>What it answers</th></tr></thead>
+          <tbody>
+            <tr><td>Owner</td><td>Operations</td><td>Who do I call?</td></tr>
+            <tr><td>Purpose</td><td>Morning stock report</td><td>What is it for?</td></tr>
+            <tr><td>End date</td><td>31 December, or "stays"</td><td>When may we stop it?</td></tr>
+          </tbody>
+        </table><p>Use the name of a team for the owner, and not of one person. People change jobs. Write each name in one way only. "Customer care" and "Cust-Care" become two teams in the report.</p><p>The end date is the one that people forget. It would have stopped the unknown machine at Pellow.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Why the tags do not show up<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Sometimes the team has added the tags, and the report is still empty. At Amazon there is a second step. Its guide says: "You must activate both types of tags separately before they can appear in Cost Explorer or on a cost allocation report." Cost Explorer is Amazon's page for looking at costs. Then you wait, because "All tags can take up to 24 hours to appear".</p><p>AI has its own problem. The FinOps Foundation writes that "New SKUs and direct model provider bills often lack native tagging." An SKU is one item on a price list. In plain words, the bill from an AI supplier may show one total for all teams. Ask the person who runs the AI helpers to keep the uses apart, for example with a separate access key for each helper. The FinOps Foundation is a membership organisation for this work.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The machine that nobody knew.</strong> At constructed Pellow Kitchens, one person had a week to find the owner of "exp-cluster-7". They asked each team when it last started something new. Marketing remembered a trial in September. The trial was over, but the machine was not. It still cost $1,440 a month. The head of data wrote "Marketing" on it, and the purpose "old trial". Nobody was angry. Marketing only said, "We thought it had stopped by itself." An end date would have asked the question for them.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers shared costs</span>
+      <h2>One jug, four glasses, and four ways to pour</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Some costs belong to everybody. At Pellow these are the order data pipeline, which loads the orders, the company dashboards, the network, security and the support plan. Together they cost $8,100 a month. Somebody must choose how to divide them, and the choice changes what each team sees.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 346" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A jug with 8,100 dollars of shared cost is poured into four glasses by use: Operations 45 percent, Marketing 30, Customer care 10, Data 15. On the right, bars for four rules. Operations sees 3,240 dollars if shared costs stay central, 5,265 with equal parts, 4,493 by own cost and 6,885 by use. Customer care sees 4,800, 6,825, 6,656 and 5,610.">
+        <defs>
+          <filter id="a2bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a2bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a2bB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a2bH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a2bL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a2bN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a2bS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a2bSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M84 52 L172 52 L164 140 L92 140 Z" fill="#FFFFFF"/>
+          <path d="M87 76 L169 76 L164 140 L92 140 Z" fill="#A9DDF3"/>
+          <path d="M172 64 C200 64 200 120 166 120" fill="none"/>
+          <path d="M84 52 L66 45 L86 68" fill="none"/>
+          <path d="M60 50 C56 80 60 130 60 166" fill="none" marker-end="url(#a2bAr)" stroke="#0B4A6B" stroke-width="3"/>
+          <path d="M34 192 L86 192 L82 264 L38 264 Z" fill="#A9DDF3"/>
+          <path d="M32 180 L38 264 L82 264 L88 180" fill="none"/>
+          <path d="M122 216 L174 216 L170 264 L126 264 Z" fill="#CDE8D6"/>
+          <path d="M120 180 L126 264 L170 264 L176 180" fill="none"/>
+          <path d="M210 248 L262 248 L258 264 L214 264 Z" fill="#CDE8D6"/>
+          <path d="M208 180 L214 264 L258 264 L264 180" fill="none"/>
+          <path d="M298 240 L350 240 L346 264 L302 264 Z" fill="#CDE8D6"/>
+          <path d="M296 180 L302 264 L346 264 L352 180" fill="none"/>
+          <path d="M376 30 L376 304" fill="none" stroke-dasharray="6 5"/>
+          <rect x="502" y="72" width="52" height="20" rx="6" fill="#FFFFFF"/>
+          <rect x="690" y="72" width="77" height="20" rx="6" fill="#FFFFFF"/>
+          <rect x="502" y="118" width="52" height="20" rx="6" fill="#FFFFFF"/>
+          <rect x="554" y="118" width="32" height="20" rx="6" fill="#A9DDF3"/>
+          <rect x="690" y="118" width="77" height="20" rx="6" fill="#FFFFFF"/>
+          <rect x="767" y="118" width="32" height="20" rx="6" fill="#CDE8D6"/>
+          <rect x="502" y="164" width="52" height="20" rx="6" fill="#FFFFFF"/>
+          <rect x="554" y="164" width="20" height="20" rx="6" fill="#A9DDF3"/>
+          <rect x="690" y="164" width="77" height="20" rx="6" fill="#FFFFFF"/>
+          <rect x="767" y="164" width="30" height="20" rx="6" fill="#CDE8D6"/>
+          <rect x="502" y="210" width="52" height="20" rx="6" fill="#FFFFFF"/>
+          <rect x="554" y="210" width="58" height="20" rx="6" fill="#A9DDF3"/>
+          <rect x="690" y="210" width="77" height="20" rx="6" fill="#FFFFFF"/>
+          <rect x="767" y="210" width="13" height="20" rx="6" fill="#CDE8D6"/>
+          <rect x="402" y="258" width="24" height="14" rx="6" fill="#FFFFFF"/>
+          <rect x="502" y="258" width="24" height="14" rx="6" fill="#A9DDF3"/>
+          <rect x="532" y="258" width="24" height="14" rx="6" fill="#CDE8D6"/>
+        </g>
+        <text class="a2bH" x="30" y="28">POURED BY USE</text>
+        <text class="a2bB" x="216" y="70">$8,100 shared</text>
+        <text class="a2bS" x="216" y="90">dashboards, pipeline,</text>
+        <text class="a2bS" x="216" y="106">network, security,</text>
+        <text class="a2bS" x="216" y="122">support plan</text>
+        <text class="a2bB" x="60" y="284" text-anchor="middle">Operations</text>
+        <text class="a2bS" x="60" y="301" text-anchor="middle">45%</text>
+        <text class="a2bL" x="148" y="284" text-anchor="middle">Marketing</text>
+        <text class="a2bS" x="148" y="301" text-anchor="middle">30%</text>
+        <text class="a2bL" x="236" y="284" text-anchor="middle">Care</text>
+        <text class="a2bS" x="236" y="301" text-anchor="middle">10%</text>
+        <text class="a2bL" x="324" y="284" text-anchor="middle">Data</text>
+        <text class="a2bS" x="324" y="301" text-anchor="middle">15%</text>
+        <text class="a2bH" x="402" y="28">FOUR RULES, TWO TEAMS</text>
+        <text class="a2bB" x="502" y="56">Operations sees</text>
+        <text class="a2bL" x="690" y="56">Customer care sees</text>
+        <text class="a2bL" x="402" y="87">Central</text>
+        <text class="a2bB" x="562" y="87">3,240</text>
+        <text class="a2bL" x="775" y="87">4,800</text>
+        <text class="a2bL" x="402" y="133">Equal parts</text>
+        <text class="a2bB" x="594" y="133">5,265</text>
+        <text class="a2bL" x="807" y="133">6,825</text>
+        <text class="a2bL" x="402" y="179">By own cost</text>
+        <text class="a2bB" x="582" y="179">4,493</text>
+        <text class="a2bL" x="804" y="179">6,656</text>
+        <text class="a2bL" x="402" y="225">By use</text>
+        <text class="a2bB" x="620" y="225">6,885</text>
+        <text class="a2bL" x="788" y="225">5,610</text>
+        <text class="a2bS" x="434" y="270">own cost</text>
+        <text class="a2bS" x="564" y="270">part of the shared cost</text>
+        <text class="a2bS" x="402" y="300">Dollars in November. The order of the two teams changes.</text>
+        <text class="a2bN" x="30" y="334">Constructed bill, with all tags in place. "By use" counts each team's questions to the dashboards.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the bill is the same each time, and only the rule changed</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>What each rule rewards<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>Rule</th><th>It is good because</th><th>But people learn to</th></tr></thead>
+          <tbody>
+            <tr><td>Keep it central</td><td>It is simple, and nobody argues</td><td>forget that it exists</td></tr>
+            <tr><td>Equal parts</td><td>Everybody understands it at once</td><td>feel unfairly treated, if they are small</td></tr>
+            <tr><td>By own cost</td><td>Large teams carry more</td><td>leave their own costs without a tag</td></tr>
+            <tr><td>By use</td><td>The team that asks more pays more</td><td>ask fewer questions, also the useful ones</td></tr>
+          </tbody>
+        </table><p>No rule is right for every company. Choose the behaviour that you can live with. If you want more people to use the dashboards, a rule by use works against you.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Agree on the rule before anybody sees a number<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Operations sees $4,493 with one rule and $6,885 with another. That is $2,392 more in a month, and Operations did nothing different. If you show the numbers first, each team will support the rule that makes its own number small.</p><p>So talk about the rule alone. Write it in one sentence, with the reason. Ask each team to agree. Then fill in the numbers. Keep the rule for at least six months. If you change it, show the old months with the new rule too. Otherwise nobody can read the trend.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Leave it in the middle, on purpose<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>You do not have to divide everything. The FinOps Foundation also accepts that a company keeps shared costs in one central place, if it decides this openly. Then one person must look after them. "Central" without a name is only another word for "no owner".</p><p>You can also mix. Pellow could divide the pipeline and the dashboards, $4,800, by use. The network, security and support, $3,300, could stay central, because no team can make them smaller.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>What did we do wrong?</strong> At constructed Pellow Kitchens, the first report divided the shared costs by own cost. Operations saw $4,493. Then somebody found the rule by use fairer, and changed it. Operations now saw $6,885. The kitchen manager called the head of data and asked, "What did we do wrong in one month?" The answer was: nothing. After this call they stopped the report for a week. The four teams agreed on one rule, wrote down why, and only then looked at the numbers again.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers showback or chargeback</span>
+      <h2>Show the cost, and keep the blame out</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">The report has one aim: the team looks at its cost and decides something. A list of the most expensive teams does not do this. People defend themselves, and then they stop reading. Show each team its own page, with the change over time and what it got for the money.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 344" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="On the left, a ranking of teams in red, with a person who turns away. On the right, one page for Operations: bars for its own cost from June to November, 1,188, 1,188, 1,296, 3,024, 3,132 and 3,240 dollars, with a jump in September. Next to it: 30 morning reports, stock numbers every hour, and one question about September.">
+        <defs>
+          <filter id="a2cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a2cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a2cB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a2cH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a2cI { font: 400 11px Inter, sans-serif; fill: #14261C; }
+          .a2cL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a2cN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a2cR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a2cS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a2cSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 70 L128 70 L144 86 L144 202 L40 202 Z" fill="#FEF2F2"/><path d="M128 70 L128 86 L144 86"/><path d="M52 100 L132 100" stroke="#47594E" stroke-width="1.4"/><path d="M52 113 L118 113" stroke="#47594E" stroke-width="1.4"/><path d="M52 126 L132 126" stroke="#47594E" stroke-width="1.4"/><path d="M52 139 L118 139" stroke="#47594E" stroke-width="1.4"/><path d="M52 152 L132 152" stroke="#47594E" stroke-width="1.4"/><path d="M52 165 L118 165" stroke="#47594E" stroke-width="1.4"/><path d="M52 178 L132 178" stroke="#47594E" stroke-width="1.4"/>
+          <g transform="translate(196 136) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#FEF2F2"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FEF2F2"/></g>
+          <path d="M296 30 L296 300" fill="none" stroke-dasharray="6 5"/>
+          <path d="M326 44 L850 44 L850 300 L326 300 Z" fill="none"/>
+          <rect x="372" y="158" width="30" height="38" rx="6" fill="#CDE8D6"/>
+          <rect x="414" y="158" width="30" height="38" rx="6" fill="#CDE8D6"/>
+          <rect x="456" y="155" width="30" height="41" rx="6" fill="#CDE8D6"/>
+          <rect x="498" y="99" width="30" height="97" rx="6" fill="#A9DDF3"/>
+          <rect x="540" y="96" width="30" height="100" rx="6" fill="#A9DDF3"/>
+          <rect x="582" y="92" width="30" height="104" rx="6" fill="#A9DDF3"/>
+          <path d="M660 96 L684 96 L700 112 L700 146 L660 146 Z" fill="#CDE8D6"/><path d="M684 96 L684 112 L700 112"/><path d="M672 126 L688 126" stroke="#47594E" stroke-width="1.4"/>
+          <path d="M660 169 L660 197 C660 209 700 209 700 197 L700 169 Z" fill="#CDE8D6"/><ellipse cx="680.0" cy="169" rx="20.0" ry="9" fill="#FFFFFF"/>
+          <path d="M344 230 L832 230" fill="none"/>
+          <g transform="translate(348 240) scale(0.8)"><circle cx="22" cy="14" r="12" fill="#A9DDF3"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#A9DDF3"/></g>
+          <path d="M414 242 L818 242 Q828 242 828 252 L828 270 Q828 280 818 280 L442 280 L424 294 L426 280 L414 280 Q404 280 404 270 L404 252 Q404 242 414 242 Z" fill="#A9DDF3"/>
+        </g>
+        <text class="a2cR" x="30" y="28">A RANKING OF TEAMS</text>
+        <text class="a2cS" x="92" y="226" text-anchor="middle">who is the worst?</text>
+        <text class="a2cS" x="218" y="226" text-anchor="middle">defends the past</text>
+        <text class="a2cR" x="30" y="262">The talk is about the people,</text>
+        <text class="a2cR" x="30" y="280">and not about the cost.</text>
+        <text class="a2cB" x="326" y="28">A PAGE FOR ONE TEAM: OPERATIONS</text>
+        <text class="a2cH" x="344" y="70">Own cost, June to November</text>
+        <text class="a2cS" x="387" y="213" text-anchor="middle">Jun</text>
+        <text class="a2cS" x="429" y="213" text-anchor="middle">Jul</text>
+        <text class="a2cS" x="471" y="213" text-anchor="middle">Aug</text>
+        <text class="a2cS" x="513" y="213" text-anchor="middle">Sep</text>
+        <text class="a2cS" x="555" y="213" text-anchor="middle">Oct</text>
+        <text class="a2cS" x="597" y="213" text-anchor="middle">Nov</text>
+        <text class="a2cL" x="402" y="148" text-anchor="middle">$1,188</text>
+        <text class="a2cB" x="597" y="86" text-anchor="middle">$3,240</text>
+        <text class="a2cH" x="660" y="82">What you got</text>
+        <text class="a2cS" x="714" y="116">30 morning stock</text>
+        <text class="a2cS" x="714" y="132">reports</text>
+        <text class="a2cS" x="714" y="180">fresh stock numbers</text>
+        <text class="a2cS" x="714" y="196">in every hour</text>
+        <text class="a2cI" x="416" y="265.0">One question: what changed in September, and do you still need it?</text>
+        <text class="a2cN" x="30" y="332">Constructed bill. Own cost only, so the rule for shared costs cannot disturb the trend.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - a trend, a result and a question start a better talk than a ranking</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Showback or chargeback?<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th></th><th>Showback</th><th>Chargeback</th></tr></thead>
+          <tbody>
+            <tr><td>What happens</td><td>The team sees its cost</td><td>The cost is taken from the team's budget</td></tr>
+            <tr><td>What you need</td><td>Tags and one rule</td><td>Also finance rules, and a way to solve disputes</td></tr>
+            <tr><td>What can go wrong</td><td>People look, and do nothing</td><td>People argue about each dollar</td></tr>
+          </tbody>
+        </table><p><strong>People disagree here.</strong> Many treat chargeback as the last and best step, because a team acts when its own money is gone. The FinOps Foundation does not rank them. It says: "The primary difference between showback and chargeback is the formality". How to fund and charge teams is a subject of <a href="https://phoebefu6.github.io/learn-data-strategy-with-phoebe/">Data Strategy</a>.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Four things on the page<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p><strong>The trend.</strong> Show six months, and not one. A single number says nothing about better or worse.</p><p><strong>The result.</strong> Put the cost next to what the team got for it. $4,800 sounds like a lot. "$4,800 for 240,000 answers to customers" can be discussed.</p><p><strong>The rule.</strong> One sentence that says how the shared part was calculated.</p><p><strong>One question.</strong> Only one, and one that the team can answer. Ten questions feel like an inspection.</p><p>Leave the other teams off the page. If the managers want to see all four, show it to them together, after each team has seen its own.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Ownership is a habit<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>One of the six principles of the FinOps Foundation is: "Everyone takes ownership for their technology usage". A report does not create this alone. It needs a fixed day in the month and a short talk of ten minutes.</p><p>Begin with the team that is most curious, and not with the most expensive one. If the talk is difficult because money or pride is involved, <a href="https://phoebefu6.github.io/learn-stakeholder-management-with-phoebe/">Stakeholder Management</a> shows how to prepare it.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>What the Foundation asks for.</strong> Its guide is clear about the first step: "Showback is always required in any FinOps practice, but chargeback is dependent on organizational accounting policies." So a company can stop at showback, and that is a complete way to work. The Foundation sells training and certificates, so it has an interest in this work growing. But this advice costs nothing to follow. You need a bill, a few names and one page for each team.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Your showback report</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">First try Pellow's bill in the exercise. Then make one page for one team in your company. Bring your bill map and the list of teams from session 1.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 246" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four steps: guess and try the designs, put owners on your own lines, write one rule for the shared costs with a reason, then make one page for one team and read it to a partner.">
+        <defs>
+          <filter id="a2dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a2dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a2dB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a2dL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a2dN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a2dS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a2dSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <g transform="translate(36 46) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#CDE8D6"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <g transform="translate(106 46) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#CDE8D6"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M188 88 L232 88" marker-end="url(#a2dAr)"/>
+          <path d="M256 49 L256 91 C256 103 306 103 306 91 L306 49 Z" fill="#CDE8D6"/><ellipse cx="281.0" cy="49" rx="25.0" ry="9" fill="#FFFFFF"/>
+          <path d="M282 108 C282 124 262 116 259 127" fill="none"/>
+          <path d="M246 127 L259 114 L316 114 L316 140 L259 140 Z" fill="#CDE8D6"/>
+          <circle cx="259" cy="127" r="3" fill="#FFFFFF"/>
+          <path d="M340 88 L386 88" marker-end="url(#a2dAr)"/>
+          <path d="M412 46 L474 46 L468 100 L418 100 Z" fill="#CDE8D6"/>
+          <path d="M412 54 C392 54 392 88 416 88" fill="none"/>
+          <path d="M474 46 L484 42" fill="none"/>
+          <path d="M404 116 L407 144 L421 144 L424 116" fill="#CDE8D6"/>
+          <path d="M430 116 L433 144 L447 144 L450 116" fill="#CDE8D6"/>
+          <path d="M456 116 L459 144 L473 144 L476 116" fill="#CDE8D6"/>
+          <path d="M482 116 L485 144 L499 144 L502 116" fill="#CDE8D6"/>
+          <path d="M530 88 L576 88" marker-end="url(#a2dAr)"/>
+          <path d="M600 36 L672 36 L688 52 L688 146 L600 146 Z" fill="#A9DDF3"/><path d="M672 36 L672 52 L688 52"/><path d="M612 66 L676 66" stroke="#47594E" stroke-width="1.4"/><path d="M612 79 L662 79" stroke="#47594E" stroke-width="1.4"/><path d="M612 92 L676 92" stroke="#47594E" stroke-width="1.4"/><path d="M612 105 L662 105" stroke="#47594E" stroke-width="1.4"/><path d="M612 118 L676 118" stroke="#47594E" stroke-width="1.4"/>
+          <g transform="translate(720 60) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CDE8D6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CDE8D6"/></g>
+          <g transform="translate(778 60) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CDE8D6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CDE8D6"/></g>
+        </g>
+        <text class="a2dL" x="106" y="178" text-anchor="middle">Guess, then try</text>
+        <text class="a2dS" x="106" y="196" text-anchor="middle">6 min</text>
+        <text class="a2dL" x="282" y="178" text-anchor="middle">Put on the owners</text>
+        <text class="a2dS" x="282" y="196" text-anchor="middle">6 min</text>
+        <text class="a2dL" x="454" y="178" text-anchor="middle">Write one rule</text>
+        <text class="a2dS" x="454" y="196" text-anchor="middle">3 min</text>
+        <text class="a2dB" x="710" y="178" text-anchor="middle">One page for one team</text>
+        <text class="a2dS" x="710" y="196" text-anchor="middle">7 min, with a partner</text>
+        <text class="a2dN" x="30" y="232">The rule comes before the numbers. Do not swap these two steps.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - names first, then the rule, then the page</figcaption>
+    </figure>
+
+    <div id="fin-bench" data-mode="split"></div>
+    <noscript><p>The exercise needs JavaScript. The figures above show its main result.</p></noscript>
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Guess, then try.</strong> Six minutes. Before you click, write down which of the four teams has the largest cost. Look at the bill with the tags of today. Then add the tags, and try all four rules for the shared costs. Write down two things: when does the largest team change, and which team moves most?</p>
+        <div class="prompt-box good"><span class="label">★ What each team sees, after you have tried</span>               Tags    All five tags in place
+               today   own     equal   by own  by use
+Operations     1,080   3,240   5,265   4,493   6,885
+Marketing      2,816   5,291   7,316   7,337   7,721
+Customer care  4,800   4,800   6,825   6,656   5,610
+Data           2,720   7,615   9,640  10,560   8,830
+Shared         8,100   8,100     -       -       -
+No owner       9,530     -       -       -       -
+Total         29,046  29,046  29,046  29,046  29,046
+
+Today, Customer care looks like the largest team. It is the
+only one with all its tags. With five tags, it is Data.</div>
+      </div>
+      <div class="step">
+        <p><strong>Put owners on your own lines.</strong> Six minutes. Take the eight to ten largest lines of your bill map. Write one team next to each. Use "shared" only if at least two teams really use it. Use "no owner" if you do not know. On paper, three columns are enough. In <a href="../starter/finops-workbook.xlsx" download>the workbook</a>, the sheet "Showback" has a blue column for the owner, and it adds up the teams for you.</p>
+        <div class="prompt-box good"><span class="label">★ Pellow's five missing owners</span>Thing              Cost    Owner       Purpose         Ends
+Test warehouse     4,320   Data        test reports    stays
+Stock refresh      2,160   Operations  stock numbers   stays
+exp-cluster-7      1,440   Marketing   old trial       ask now
+Old copies         1,035   Marketing   old campaigns   ask
+Audit logs           575   Data        for auditors    stays
+Total              9,530</div>
+      </div>
+      <div class="step">
+        <p><strong>Write one rule for the shared costs.</strong> Three minutes. One sentence for the rule, one for the reason, and one for its weak point. Do this before you calculate. In the sheet, the column "Split in %" must add up to 100%. To keep the costs central, leave out the shared part, and write who looks after it.</p>
+        <div class="prompt-box good"><span class="label">★ Pellow's rule</span>Rule:   We divide the shared $8,100 by each team's share of
+        the questions to the dashboards: 45, 30, 10, 15.
+Reason: The pipeline and the dashboards are the largest part,
+        and they exist to answer these questions.
+Weak:   Network and security do not follow the questions.
+        We look at the rule again in six months.</div>
+      </div>
+      <div class="step">
+        <p><strong>Make one page for one team, and read it aloud.</strong> Seven minutes. Choose one team. Write its own cost, its shared part, what it got, and one question. Then a partner plays the head of that team. They say what they feel when they hear it. If they feel accused, change the sentence.</p>
+        <div class="prompt-box good"><span class="label">★ Pellow's showback report for Operations</span>Operations, November 2026                        $
+Morning stock report                         1,080
+Stock dashboard refresh                      2,160
+Own cost                                     3,240
+Part of the shared costs, 45% of 8,100       3,645
+Total                                        6,885
+
+Trend:    own cost was 1,188 in June. It rose in September.
+You got:  30 morning reports, and new stock numbers
+          in every hour of the day and the night.
+Question: since September the numbers are refreshed four
+          times as often. Who needs this, and at what time?</div>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A report that starts a fight</span>Ranking of the most expensive teams:
+1. Data  2. Marketing  3. Operations  4. Customer care
+Please reduce your costs by the end of the month.
+
+Which rule was used? What did they get for it?
+Which line can they change?</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 3</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Put a real tag on your largest line without an owner. Look the next day to see if it shows up in the cost report.</li>
+      <li>Send your rule for the shared costs to the other team leads, without any numbers. Ask what they would change.</li>
+      <li>Show the page to the team that you wrote it for. Write down their first question. It tells you what is missing.</li>
+      <li>Ask each team what it got in the month, as a number: reports, answers or orders. You divide by this number in session 3.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and session 2 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">1 · A team's cost rises from $4,493 to $6,885 between two reports. The team says that it changed nothing. What do you check first?</p>
+      <button class="qopt" type="button">A · Whether the team has started a new machine without telling you</button>
+      <button class="qopt" type="button">B · Whether the supplier has raised its prices in this month</button>
+      <button class="qopt" type="button">C · Whether the team has more people than in the last month</button>
+      <button class="qopt" type="button">D · Whether the rule for the shared costs was changed</button>
+      <p class="qwhy">The own cost of the team can stay the same while its total moves. Show the own cost and the shared part on two separate lines. Then everybody can see which of the two changed.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="1">
+      <p class="qtext">2 · Today, one team looks like the most expensive one. A third of the bill has no tag. What do you say in the meeting?</p>
+      <button class="qopt" type="button">A · This team should cut first, because its number is the highest</button>
+      <button class="qopt" type="button">B · We cannot compare the teams yet. We add the missing owners first</button>
+      <button class="qopt" type="button">C · We divide the third without a tag equally, and then compare</button>
+      <button class="qopt" type="button">D · We leave the third out, because it belongs to nobody</button>
+      <p class="qwhy">A team with complete tags looks expensive next to teams with missing ones. At Pellow, Customer care was first only until the other tags were there. Good order must not be punished.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="0">
+      <p class="qtext">3 · You want many more people in the company to use the dashboards this year. Which rule for their cost fits best?</p>
+      <button class="qopt" type="button">A · Keep the cost central, with one person who looks after it</button>
+      <button class="qopt" type="button">B · Divide it by use, so that each question has a price</button>
+      <button class="qopt" type="button">C · Divide it by own cost, so that large teams pay for it</button>
+      <button class="qopt" type="button">D · Divide it by the number of dashboards that a team has built</button>
+      <p class="qwhy">A price on each question teaches people to ask less. For now, you want the opposite. Later, when the use is high and some of it is wasteful, a rule by use can be the better one.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Showback, chargeback and ownership</span><span class="note">FinOps Foundation, read December 2026. A membership organisation that also sells training</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Shared costs may stay central</span><span class="note">FinOps Foundation, guide to allocation. In our own words</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">AI bills often lack tags</span><span class="note">FinOps Foundation, AI FinOps overview, updated 2 December 2026</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Tags must be activated, and need up to 24 hours</span><span class="note">Amazon Web Services, billing guide, read December 2026</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">All 12 ways to divide the bill</span><span class="note">Calculated in the page. A separate Python program gives the same results</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">How to fund and charge teams</span><span class="note">In the course Data Strategy</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Pellow Kitchens, its teams and its stories</span><span class="note">Constructed for teaching</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Session 2 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>Owner, purpose, end date</b><span>Three tags are enough to start.</span></div>
+      <div class="cheat-item"><b>Largest first</b><span>Two tags can cover most of the nameless cost.</span></div>
+      <div class="cheat-item"><b>The rule before the numbers</b><span>Agree on it, write the reason, keep it.</span></div>
+      <div class="cheat-item"><b>Two lines, not one</b><span>Own cost and shared part, shown apart.</span></div>
+      <div class="cheat-item"><b>Central needs a name</b><span>One person looks after what is not divided.</span></div>
+      <div class="cheat-item"><b>Trend, result, one question</b><span>And no ranking of teams.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>Each team can now see its part. The next question is if the price is right for what it gets. Session 3 divides the cost by reports, orders and answers.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Session 2 of 6 · learn-finops-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="a1-read-the-bill.html">← Prev: Read the bill</a> &nbsp;·&nbsp; <a href="a3-what-does-one-answer-cost.html">Next: What does one answer cost? →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/bill-data.js?v=1"></script>
+<script src="../assets/bill-live.js?v=1"></script>
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

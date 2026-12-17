@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 1 of 6. Sort one month of cloud and AI charges, mark what nobody can explain, and find out why the bill really grew.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Read the bill - learn finops with phoebe">
+<meta property="og:description" content="Session 1 of 6. Sort one month of cloud and AI charges, mark what nobody can explain, and find out why the bill really grew.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-finops-with-phoebe/courses/a1-read-the-bill.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-finops-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Read the bill - learn finops with phoebe">
+<meta name="twitter:description" content="Session 1 of 6. Sort one month of cloud and AI charges, mark what nobody can explain, and find out why the bill really grew.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-finops-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Session 1 · Read the bill - learn finops with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-finops-with-phoebe</a> / Session 1 of 6</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">FinOps for Data &amp; AI Leaders · Session 1 of 6</div>
+    <h1>Read <span class="accent">the bill</span></h1>
+    <p class="sub">The bill for data and AI has doubled. Finance asks why, and the honest answer is that nobody knows. The invoice has hundreds of lines with technical names. Today you turn it into one page that a leader can read. You do not need to know what a cluster is.</p>
+    <div class="chip-row">
+      <span class="chip level">🟢 Foundational</span>
+      <span class="chip audience">Leaders who answer for a data or AI budget</span>
+      <span class="chip audience">No code needed</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · Three questions, one formula, three causes</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: draw your bill map</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">This is the start. The example is <strong>Pellow Kitchens, a constructed company</strong> that sends meal kits to homes. It pays for a data warehouse, some machines, storage and two AI helpers. From June to November 2026 the bill went from $14,286 to $29,046. The company and the bill are made up. The AI prices in it are real, read on 17 December 2026. Every month is counted as 30 days.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> A bill map: one page that shows what each part of the bill is for, which part grew, why it grew, and how much nobody can explain.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers three questions</span>
+      <h2>Ask the bill one question at a time</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">A cloud bill is not hard because it is long. It is hard because it answers three different questions at once: what was bought, who used it, and what it was for. Sort the same lines three times, and it becomes readable.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A long paper bill is sorted three times. The first tray is what was bought: warehouse, AI models, storage. The second is who used it: four teams. The third is what it was for: the morning report, the help assistant. The suppliers fill in the first tray. The other two you fill in yourself.">
+        <defs>
+          <filter id="a1aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a1aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a1aB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a1aH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a1aL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a1aN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a1aS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a1aSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 60 L144 60 L160 76 L160 250 L40 250 Z" fill="#CDE8D6"/><path d="M144 60 L144 76 L160 76"/><path d="M52 90 L148 90" stroke="#47594E" stroke-width="1.4"/><path d="M52 103 L134 103" stroke="#47594E" stroke-width="1.4"/><path d="M52 116 L148 116" stroke="#47594E" stroke-width="1.4"/><path d="M52 129 L134 129" stroke="#47594E" stroke-width="1.4"/><path d="M52 142 L148 142" stroke="#47594E" stroke-width="1.4"/><path d="M52 155 L134 155" stroke="#47594E" stroke-width="1.4"/><path d="M52 168 L148 168" stroke="#47594E" stroke-width="1.4"/><path d="M52 181 L134 181" stroke="#47594E" stroke-width="1.4"/>
+          <path d="M172 110 C220 80 230 70 270 70" fill="none" marker-end="url(#a1aAr)"/>
+          <path d="M172 156 L270 156" fill="none" marker-end="url(#a1aAr)"/>
+          <path d="M172 200 C220 236 230 244 270 244" fill="none" marker-end="url(#a1aAr)"/>
+          <path d="M284 45 L284 91 C284 103 340 103 340 91 L340 45 Z" fill="#CDE8D6"/><ellipse cx="312.0" cy="45" rx="28.0" ry="9" fill="#FFFFFF"/>
+          <g transform="translate(290 124) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#A9DDF3"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#A9DDF3"/></g>
+          <g transform="translate(276 210) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#A9DDF3"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M700 40 L700 280" fill="none" stroke-dasharray="6 5"/>
+        </g>
+        <text class="a1aH" x="100" y="40" text-anchor="middle">THE BILL</text>
+        <text class="a1aS" x="100" y="276" text-anchor="middle">16 things in</text>
+        <text class="a1aS" x="100" y="292" text-anchor="middle">November</text>
+        <text class="a1aH" x="362" y="60">What was bought?</text>
+        <text class="a1aS" x="362" y="80">Warehouse, AI models, storage. It is on the bill.</text>
+        <text class="a1aB" x="362" y="152">Who used it?</text>
+        <text class="a1aS" x="362" y="172">Only if somebody wrote it down. A third has no name.</text>
+        <text class="a1aB" x="362" y="240">What was it for?</text>
+        <text class="a1aS" x="362" y="260">The morning report, answers for customers. Ask people.</text>
+        <text class="a1aS" x="774" y="62" text-anchor="middle">filled in by</text>
+        <text class="a1aL" x="774" y="80" text-anchor="middle">the supplier</text>
+        <text class="a1aS" x="774" y="160" text-anchor="middle">filled in by</text>
+        <text class="a1aB" x="774" y="178" text-anchor="middle">you</text>
+        <text class="a1aS" x="774" y="246" text-anchor="middle">filled in by</text>
+        <text class="a1aB" x="774" y="264" text-anchor="middle">you</text>
+        <text class="a1aN" x="30" y="324">Constructed company. The second and third questions are the ones that help you decide.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the supplier answers the first question, and you answer the other two</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>The same line, three answers<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Take one line from November: <strong>ai-help-assistant, $4,800</strong>.</p><table class="clean">
+          <thead><tr><th>Question</th><th>Answer</th><th>Who can act on it</th></tr></thead>
+          <tbody>
+            <tr><td>What was bought?</td><td>An AI model</td><td>The person who buys it</td></tr>
+            <tr><td>Who used it?</td><td>Customer care</td><td>The head of customer care</td></tr>
+            <tr><td>What was it for?</td><td>240,000 answers to customers</td><td>Everybody who cares about customers</td></tr>
+          </tbody>
+        </table><p>The last answer is the useful one. You can ask if 240,000 answers are worth $4,800. You cannot ask that about "AI model".</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>The words you will meet<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p><strong>Warehouse:</strong> the place where company data is stored and asked questions. You pay for the time it runs.</p><p><strong>Unit-hour:</strong> one unit of computing power, running for one hour. A larger machine has more units.</p><p><strong>Token:</strong> a short piece of text, about four characters. AI models charge for the tokens they read and write.</p><p><strong>Storage:</strong> space for data. It is cheap for each gigabyte, and it only grows.</p><p>These four explain most lines of a data and AI bill. How one supplier charges in detail is in its own course, for example <a href="https://phoebefu6.github.io/learn-snowflake-with-phoebe/">Snowflake</a> or <a href="https://phoebefu6.github.io/learn-bigquery-with-phoebe/">BigQuery</a>.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>What FinOps means<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>FinOps is made from the words Finance and DevOps. The FinOps Foundation, a membership organisation for this work, calls it "an operational framework and cultural practice which maximizes the business value of technology". In plain words: engineers, finance and the business look at the same numbers and decide together. The aim is value. Sometimes that means that you spend more.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The meeting about the wrong question.</strong> At constructed Pellow Kitchens, the head of data brought the invoice to the monthly meeting. It said "Warehouse: $13,416". The finance partner asked if the warehouse could be smaller. Nobody could answer. In the next month the page said: "Morning stock report, $1,080. Test warehouse, $4,320." The kitchen manager looked at it and asked, "Why does a test cost four times as much as the report we use every day?" That was the right question.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers price times quantity</span>
+      <h2>Every line is a price times a quantity</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">However strange the name, each line of the bill is one price multiplied by one amount. When a line grows, either the price went up or you used more. Look at both numbers before you call anybody.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bars for each service in June and November. Warehouse grows from 7,596 to 13,416 dollars, AI models from 1,320 to 6,560, machine learning from 660 to 3,240, storage from 1,610 to 2,530. Network, security and support hardly move: 3,100 to 3,300.">
+        <defs>
+          <filter id="a1bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a1bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a1bB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a1bH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a1bL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a1bN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a1bS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a1bSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="164" y="46" width="213" height="14" rx="6" fill="#CDE8D6"/>
+          <rect x="164" y="63" width="376" height="18" rx="6" fill="#166534"/>
+          <rect x="164" y="98" width="37" height="14" rx="6" fill="#CDE8D6"/>
+          <rect x="164" y="115" width="184" height="18" rx="6" fill="#A9DDF3"/>
+          <rect x="164" y="150" width="18" height="14" rx="6" fill="#CDE8D6"/>
+          <rect x="164" y="167" width="91" height="18" rx="6" fill="#166534"/>
+          <rect x="164" y="202" width="45" height="14" rx="6" fill="#CDE8D6"/>
+          <rect x="164" y="219" width="71" height="18" rx="6" fill="#166534"/>
+          <rect x="164" y="254" width="87" height="14" rx="6" fill="#CDE8D6"/>
+          <rect x="164" y="271" width="92" height="18" rx="6" fill="#166534"/>
+          <path d="M620 46 L620 286" fill="none" stroke-dasharray="6 5"/>
+          <g transform="translate(650 60) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#CDE8D6"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M656 179 L656 227 C656 239 716 239 716 227 L716 179 Z" fill="#A9DDF3"/><ellipse cx="686.0" cy="179" rx="30.0" ry="9" fill="#FFFFFF"/>
+        </g>
+        <text class="a1bH" x="30" y="28">DOLLARS IN JUNE (LIGHT) AND IN NOVEMBER (DARK)</text>
+        <text class="a1bL" x="150" y="68" text-anchor="end">Warehouse</text>
+        <text class="a1bS" x="385" y="58">7,596</text>
+        <text class="a1bH" x="548" y="77">13,416</text>
+        <text class="a1bB" x="150" y="120" text-anchor="end">AI models</text>
+        <text class="a1bS" x="209" y="110">1,320</text>
+        <text class="a1bB" x="356" y="129">6,560</text>
+        <text class="a1bL" x="150" y="172" text-anchor="end">Machine learning</text>
+        <text class="a1bS" x="190" y="162">660</text>
+        <text class="a1bH" x="263" y="181">3,240</text>
+        <text class="a1bL" x="150" y="224" text-anchor="end">Storage</text>
+        <text class="a1bS" x="217" y="214">1,610</text>
+        <text class="a1bH" x="243" y="233">2,530</text>
+        <text class="a1bL" x="150" y="276" text-anchor="end">All others</text>
+        <text class="a1bS" x="259" y="266">3,100</text>
+        <text class="a1bH" x="264" y="285">3,300</text>
+        <text class="a1bH" x="736" y="88">the price</text>
+        <text class="a1bS" x="736" y="106">did not change</text>
+        <text class="a1bB" x="736" y="196">the quantity</text>
+        <text class="a1bS" x="736" y="214">more hours,</text>
+        <text class="a1bS" x="736" y="230">more answers</text>
+        <text class="a1bN" x="30" y="320">Constructed bill. AI models include the two helpers: answers for customers, and labels for reviews.</text>
+        <text class="a1bN" x="30" y="340">The warehouse and the AI models together: 75% of the growth.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - two services explain three quarters of the growth</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Which of the two moved?<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The FinOps Foundation puts it in one sentence for AI: "Cost equals price times quantity." It is true for all lines.</p><table class="clean">
+          <thead><tr><th>Line</th><th>Price</th><th>Quantity, June</th><th>Quantity, November</th></tr></thead>
+          <tbody>
+            <tr><td>Test warehouse</td><td>$3.00 for a unit-hour</td><td>264</td><td>1,440</td></tr>
+            <tr><td>Stock dashboard refresh</td><td>$3.00 for a unit-hour</td><td>180</td><td>720</td></tr>
+            <tr><td>Review labels</td><td>0.44 cents for a review</td><td>300,000</td><td>400,000</td></tr>
+          </tbody>
+        </table><p>The prices stayed the same. The first line has more than five times as many hours. Nobody tested five times as much. The machine was simply on.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Prices move too<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Read the price column at least every three months. The Foundation notes for AI that "Models are released and repriced often."</p><p>It goes in both directions. New models are often cheaper for the same work. But Google's price page of December 2026 says that one of its models, Gemini 3.8 Flash, costs $0.75 for a million input tokens until 31 December, and $1.50 after that. A team that uses it pays double in January for the same work.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Four kinds of cost<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Ask which cost a report shows, because the same use can have four numbers. FOCUS is an open standard that describes how bills should look. It separates them:</p><table class="clean">
+          <thead><tr><th>Name</th><th>In plain words</th></tr></thead>
+          <tbody>
+            <tr><td>List cost</td><td>The public price</td></tr>
+            <tr><td>Contracted cost</td><td>After the price that you negotiated</td></tr>
+            <tr><td>Billed cost</td><td>What is on the invoice this month</td></tr>
+            <tr><td>Effective cost</td><td>After discounts, with payments in advance spread over their time</td></tr>
+          </tbody>
+        </table><p>If you pay for a year in advance, the billed cost is high in one month and low in eleven. For decisions, use the effective cost. For the invoice, use the billed cost.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>One standard for many bills.</strong> Each supplier has its own words for the same thing, so a company with three suppliers has three puzzles. FOCUS "normalizes billing data across technology vendors", in the words of its own site. Version 1.5 was approved on 3 December 2026. The FinOps Foundation supports it. If your supplier offers an export in this format, ask for it. You then learn one set of column names, and not three.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers three causes of growth</span>
+      <h2>Why did it double? Usually not for one reason</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Orders at Pellow grew by 35%, and the bill by 103%. So growth of the business is only a small part of the story. Put each increase into one of three groups: something new, something left on, or more use.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 344" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The growth of 14,760 dollars split into three groups. New things: 6,240, or 42%. Left on or set higher: 6,288, or 43%. More use: 2,232, or 15%. A screen shows the new things, a dial the things left on, and a person with a box the use.">
+        <defs>
+          <filter id="a1cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a1cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a1cB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a1cH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a1cL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a1cN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a1cR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a1cV { font: 800 18px Inter, sans-serif; fill: #14532D; }
+          .a1cW { font: 800 12px Inter, sans-serif; fill: #FFFFFF; }
+        </style>
+        <g filter="url(#a1cSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="30" y="46" width="346" height="46" rx="6" fill="#CDE8D6"/>
+          <rect x="380" y="46" width="348" height="46" rx="6" fill="#A9DDF3"/>
+          <rect x="732" y="46" width="118" height="46" rx="6" fill="#166534"/>
+          <rect x="40" y="124" width="78" height="58" rx="8" fill="#CDE8D6"/><path d="M40 142 L118 142"/><circle cx="51" cy="133" r="2"/><circle cx="60" cy="133" r="2"/>
+          <g transform="translate(392 118) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#A9DDF3"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <g transform="translate(730 120) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CDE8D6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CDE8D6"/></g>
+          <path d="M30 226 L850 226" fill="none"/>
+          <rect x="230" y="240" width="165" height="20" rx="6" fill="#CDE8D6"/>
+          <rect x="230" y="270" width="249" height="20" rx="6" fill="#A9DDF3"/>
+        </g>
+        <text class="a1cH" x="30" y="28">14,760 DOLLARS MORE IN A MONTH. WHERE DO THEY COME FROM?</text>
+        <text class="a1cV" x="203" y="74" text-anchor="middle">6,240</text>
+        <text class="a1cV" x="554" y="74" text-anchor="middle">6,288</text>
+        <text class="a1cW" x="791" y="74" text-anchor="middle">2,232</text>
+        <text class="a1cH" x="140" y="140">Something new: 42%</text>
+        <text class="a1cL" x="140" y="160">Help assistant, since August: 4,800</text>
+        <text class="a1cR" x="140" y="178">A machine that nobody knows: 1,440</text>
+        <text class="a1cB" x="480" y="140">Left on, or set higher: 43%</text>
+        <text class="a1cL" x="480" y="160">Test warehouse: 3,528</text>
+        <text class="a1cL" x="480" y="178">Stock refresh: 1,620</text>
+        <text class="a1cL" x="480" y="196">Forecast machine: 1,140</text>
+        <text class="a1cH" x="790" y="140">More</text>
+        <text class="a1cH" x="790" y="156">use: 15%</text>
+        <text class="a1cH" x="30" y="254">COST FOR EACH ORDER</text>
+        <text class="a1cL" x="404" y="255">27 cents in June</text>
+        <text class="a1cB" x="488" y="285">41 cents in November</text>
+        <text class="a1cN" x="30" y="324">Constructed bill. The same 14,760 in three groups, so you can act on each one in a different way.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - only 15 of every 100 new dollars came from more business</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Each group needs a different talk<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>Group</th><th>Question</th><th>Who answers</th></tr></thead>
+          <tbody>
+            <tr><td>Something new</td><td>Did we decide this, and is it worth it?</td><td>The person who asked for it</td></tr>
+            <tr><td>Left on, or set higher</td><td>Who can turn it back, and when?</td><td>The person who runs it</td></tr>
+            <tr><td>More use</td><td>Does the cost grow slower than the business?</td><td>You and the finance partner</td></tr>
+          </tbody>
+        </table><p>Only the third group is healthy by itself. And even there, look at the cost for each order. If it falls while the total grows, the company is getting better at this.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>The line that nobody knows<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>One machine, "exp-cluster-7", has cost $1,440 each month since September. Nobody in the meeting knew it. Do not turn it off in the meeting. Write it on the map as "unknown", with its amount, and give one person a week to find out.</p><p>A map with an honest unknown line is better than a complete one with guesses. It also shows progress: next month, the line should be smaller.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Is everybody in this situation?<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>A survey can help you to explain the topic, if you read it with care. In the State of FinOps 2026, "98% of respondents now manage AI spend". Two years earlier it was 31%. The survey had 1,192 answers.</p><p>The people who answer work with FinOps already, and the Foundation that asks also sells training. So it does not describe all companies. It does show that AI has moved into this work very quickly.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The sentence that calmed the room.</strong> At constructed Pellow Kitchens, the finance partner had written: "Data costs are out of control." The head of data answered with three lines. "$6,240 is new, and we chose most of it. $6,288 is machines and settings that we left on, and we will fix it. $2,232 is more business." The talk changed. It was no longer about blame. It was about which of the first two to look at on Monday.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Your bill map</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">Use the bill of one month. If you have no access, ask the finance partner for an export, and use Pellow's bill today. Paper is enough. A spreadsheet is quicker.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 246" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four steps: take one month of the bill, sort the lines by what they are for, mark what grew, and circle what nobody knows. The result is one page with five lines and an unknown line.">
+        <defs>
+          <filter id="a1dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a1dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a1dB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a1dL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a1dN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a1dR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a1dS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a1dSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M44 42 L108 42 L124 58 L124 146 L44 146 Z" fill="#CDE8D6"/><path d="M108 42 L108 58 L124 58"/><path d="M56 72 L112 72" stroke="#47594E" stroke-width="1.4"/><path d="M56 85 L98 85" stroke="#47594E" stroke-width="1.4"/><path d="M56 98 L112 98" stroke="#47594E" stroke-width="1.4"/><path d="M56 111 L98 111" stroke="#47594E" stroke-width="1.4"/><path d="M56 124 L112 124" stroke="#47594E" stroke-width="1.4"/><path d="M56 137 L98 137" stroke="#47594E" stroke-width="1.4"/>
+          <path d="M140 94 L190 94" marker-end="url(#a1dAr)"/>
+          <path d="M206 69 L206 113 C206 125 248 125 248 113 L248 69 Z" fill="#CDE8D6"/><ellipse cx="227.0" cy="69" rx="21.0" ry="9" fill="#FFFFFF"/>
+          <path d="M258 69 L258 113 C258 125 300 125 300 113 L300 69 Z" fill="#A9DDF3"/><ellipse cx="279.0" cy="69" rx="21.0" ry="9" fill="#FFFFFF"/>
+          <path d="M310 69 L310 113 C310 125 352 125 352 113 L352 69 Z" fill="#CDE8D6"/><ellipse cx="331.0" cy="69" rx="21.0" ry="9" fill="#FFFFFF"/>
+          <path d="M374 94 L424 94" marker-end="url(#a1dAr)"/>
+          <rect x="444" y="104" width="30" height="34" rx="6" fill="#CDE8D6"/>
+          <rect x="482" y="60" width="30" height="78" rx="6" fill="#A9DDF3"/>
+          <rect x="520" y="96" width="30" height="42" rx="6" fill="#CDE8D6"/>
+          <path d="M572 94 L622 94" marker-end="url(#a1dAr)"/>
+          <path d="M650 36 L730 36 L746 52 L746 152 L650 152 Z" fill="#A9DDF3"/><path d="M730 36 L730 52 L746 52"/><path d="M662 66 L734 66" stroke="#47594E" stroke-width="1.4"/><path d="M662 79 L720 79" stroke="#47594E" stroke-width="1.4"/><path d="M662 92 L734 92" stroke="#47594E" stroke-width="1.4"/><path d="M662 105 L720 105" stroke="#47594E" stroke-width="1.4"/>
+          <circle cx="772" cy="94" r="16" fill="#FEF2F2"/>
+        </g>
+        <text class="a1dL" x="84" y="178" text-anchor="middle">One month</text>
+        <text class="a1dS" x="84" y="196" text-anchor="middle">4 min</text>
+        <text class="a1dL" x="278" y="178" text-anchor="middle">Sort by purpose</text>
+        <text class="a1dS" x="278" y="196" text-anchor="middle">8 min</text>
+        <text class="a1dL" x="498" y="178" text-anchor="middle">Mark what grew</text>
+        <text class="a1dS" x="498" y="196" text-anchor="middle">6 min</text>
+        <text class="a1dR" x="772" y="99" text-anchor="middle">?</text>
+        <text class="a1dB" x="710" y="178" text-anchor="middle">Circle the unknown</text>
+        <text class="a1dS" x="710" y="196" text-anchor="middle">4 min</text>
+        <text class="a1dN" x="30" y="232">The question mark is part of the result. Do not hide it.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - many lines become one page with an honest gap</figcaption>
+    </figure>
+
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Take one month.</strong> Four minutes. Open your bill, or <a href="../starter/finops-workbook.xlsx" download>the workbook</a> with Pellow's bill in the sheet "Bill". Choose the last full month. Write the total at the top of your page, and the total of the same bill six months ago.</p>
+      </div>
+      <div class="step">
+        <p><strong>Sort the largest lines by purpose.</strong> Eight minutes. You do not need all lines. Take the eight to ten largest. For each, write what it is for in words that a kitchen manager would understand. If you do not know, write "unknown". Do not guess.</p>
+        <div class="prompt-box good"><span class="label">★ Pellow's eight largest lines, November</span>Amount   On the bill          What it is for
+4,800    ai-help-assistant    answers for customers
+4,320    wh-test              testing new reports
+2,640    wh-dashboards        dashboards for all teams
+2,160    pipe-orders          loads orders every hour
+2,160    job-stock-refresh    keeps stock numbers fresh
+1,800    ml-notebook-gpu      sales forecast for Monday
+1,760    ai-review-labels     sorts customer reviews
+1,440    exp-cluster-7        unknown</div>
+      </div>
+      <div class="step">
+        <p><strong>Mark what grew, and why.</strong> Six minutes. Compare with the older month. Give each increase one letter: N for new, L for left on or set higher, U for more use. In the workbook, the sheet "Bill map" shows the growth for each service.</p>
+        <div class="prompt-box good"><span class="label">★ Pellow's three groups</span>N  new things                 6,240    42%
+L  left on, or set higher     6,288    43%
+U  more use                   2,232    15%
+   growth in the month       14,760   100%
+
+Orders grew by 35%. The bill grew by 103%.</div>
+      </div>
+      <div class="step">
+        <p><strong>Circle the unknown and read it aloud.</strong> Four minutes. Show the page to a partner who does not work with data. They say back what your team spends money on. If they use a technical word, replace it on your page.</p>
+        <div class="prompt-box good"><span class="label">★ Pellow's bill map</span>November 2026: $29,046      June: $14,286
+For each order: 41 cents    June: 27 cents
+
+Answers and labels by AI      6,560
+Reports and dashboards        6,936
+Testing and forecasting       6,120
+Storage and data pipeline     4,690
+Network, security, support    3,300
+Unknown: exp-cluster-7        1,440   one person, one week
+Total                        29,046   the same as the bill</div>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A map that explains nothing</span>Warehouse costs: high.
+AI costs: rising fast.
+Action: optimise cloud spend.
+
+What is it for? What changed?
+Who can answer the question on Monday?</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 2</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Finish the list until your lines cover at least 80% of the bill. Leave the small rest as "other".</li>
+      <li>Give the unknown line to one person, with a date. Ask them to find out who started it and when.</li>
+      <li>Ask the finance partner which kind of cost they see: the invoice, or a number with discounts spread over the year.</li>
+      <li>Write down every team that uses something on your map. You need the list in session 2.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and session 1 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">1 · The data bill grew by 60% in six months. The finance partner says, "Business is good, so that is normal." What do you check first?</p>
+      <button class="qopt" type="button">A · Whether the supplier raised its prices for everybody</button>
+      <button class="qopt" type="button">B · Whether other companies have the same growth</button>
+      <button class="qopt" type="button">C · Whether the cost for each order also went up</button>
+      <button class="qopt" type="button">D · Whether the budget was too small from the start</button>
+      <p class="qwhy">If the cost for each order stays the same, growth explains the bill. If it rises, something else is in there. At Pellow it went from 27 to 41 cents, and only 15% of the growth was more business.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="0">
+      <p class="qtext">2 · A line on the bill is four times as high as in June. The price has not changed. What does that tell you?</p>
+      <button class="qopt" type="button">A · The quantity is four times as high, so ask what is running</button>
+      <button class="qopt" type="button">B · The supplier made a mistake, so ask for money back</button>
+      <button class="qopt" type="button">C · The team works four times as much, so ask for more people</button>
+      <button class="qopt" type="button">D · The line is old, so it can be turned off now</button>
+      <p class="qwhy">Cost is price times quantity. If one did not move, the other did. The next step is to find out what uses the hours: real work, or a machine that nobody stopped.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="1">
+      <p class="qtext">3 · In the meeting, nobody knows a machine that costs $1,440 a month. What is the best next step?</p>
+      <button class="qopt" type="button">A · Turn it off now, because nobody has asked for it</button>
+      <button class="qopt" type="button">B · Write it down as unknown, and give one person a week</button>
+      <button class="qopt" type="button">C · Put it under "other", so that the map is complete</button>
+      <button class="qopt" type="button">D · Divide it between all teams, because that is fair</button>
+      <p class="qwhy">Turning it off may break something for a person who was not in the room. Hiding it under "other" means that you pay for it for another year. An open line with a name and a date gets answered.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">What FinOps is, and the survey of 2026</span><span class="note">FinOps Foundation, read December 2026. A membership organisation that also sells training</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Price times quantity, and prices that change</span><span class="note">FinOps Foundation, AI FinOps overview, updated 2 December 2026</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">A price that doubles</span><span class="note">Google, Gemini API prices, read 17 December 2026</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">One format for bills, and four kinds of cost</span><span class="note">FOCUS 1.5, approved 3 December 2026, read at source. The plain words are ours</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">The numbers of the bill</span><span class="note">Calculated by us from the constructed bill in the workbook</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">How each supplier charges</span><span class="note">In the courses about each platform</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Pellow Kitchens and its stories</span><span class="note">Constructed for teaching</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Session 1 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>Three questions</b><span>What was bought, who used it, what was it for.</span></div>
+      <div class="cheat-item"><b>Price times quantity</b><span>One of the two moved. Find out which.</span></div>
+      <div class="cheat-item"><b>New, left on, more use</b><span>Three causes, and three different talks.</span></div>
+      <div class="cheat-item"><b>Cost for each order</b><span>It shows if growth is healthy.</span></div>
+      <div class="cheat-item"><b>Keep the unknown</b><span>Give it an amount, a person and a date.</span></div>
+      <div class="cheat-item"><b>Say it in plain words</b><span>"Answers for customers", and not "AI model".</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>You know what the bill is for. Session 2 asks who it belongs to: tags, shared costs, and a report in which each team sees its own part.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Session 1 of 6 · learn-finops-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="../index.html">← Course home</a> &nbsp;·&nbsp; <a href="a2-who-spends-what.html">Next: Who spends what? →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 4 of 6. Find the waste in a data and AI bill, cut it without breaking what people depend on, and rank the savings by money, effort and risk.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Cut waste first - learn finops with phoebe">
+<meta property="og:description" content="Session 4 of 6. Find the waste in a data and AI bill, cut it without breaking what people depend on, and rank the savings by money, effort and risk.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-finops-with-phoebe/courses/a4-cut-waste-first.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-finops-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cut waste first - learn finops with phoebe">
+<meta name="twitter:description" content="Session 4 of 6. Find the waste in a data and AI bill, cut it without breaking what people depend on, and rank the savings by money, effort and risk.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-finops-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Session 4 · Cut waste first - learn finops with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-finops-with-phoebe</a> / Session 4 of 6</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">FinOps for Data &amp; AI Leaders · Session 4 of 6</div>
+    <h1>Cut <span class="accent">waste first</span></h1>
+    <p class="sub">Somebody has asked you to lower the bill by 30%. The quick way is to cut everything by 30%. That hurts the people who need the data, and it leaves the real waste in place. Today you look for money that helps nobody. You test each cut against a promise before you make it.</p>
+    <div class="chip-row">
+      <span class="chip level">🟡 Intermediate</span>
+      <span class="chip audience">Leaders who must lower a bill</span>
+      <span class="chip audience">No code needed</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · Three kinds of waste, promises, order</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: the Doubled Bill</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">You have a bill map, a list of owners and the cost of one answer. Now you use them. The example is still <strong>Pellow Kitchens, a constructed meal-kit company</strong>. Its bill doubled from June to November 2026, to $29,046 a month. The exercise on this page is the main one. It calculates 972 different plans. The company, its tests and its days of work are made up, and the AI prices are real, read on 17 December 2026. A warehouse is the place where data is stored and questioned, and you pay for the time it runs.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> A savings list: each cut with its amount, its days of work, its owner and the promise that must still hold. It has a second part with the title "do not cut".</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers three kinds of waste</span>
+      <h2>Look for money that helps nobody</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Waste is not the same as a high cost. The company dashboards are expensive, and four teams use them every day. Waste is what you could stop tomorrow without a single phone call. It usually has one of three forms.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 366" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One week of the test warehouse, hour by hour. It is needed from 8 to 20 on five days, shown in blue. It runs in all other hours too, shown in red. It is on for 720 hours in a month and needed for 264, so for 37 percent of the time.">
+        <defs>
+          <filter id="a4aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a4aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a4aB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a4aH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a4aL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a4aN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a4aR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a4aS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a4aSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="66" y="44" width="336" height="13" rx="6" fill="#FEF2F2"/>
+          <rect x="178" y="44" width="168" height="13" rx="6" fill="#A9DDF3"/>
+          <rect x="66" y="63" width="336" height="13" rx="6" fill="#FEF2F2"/>
+          <rect x="178" y="63" width="168" height="13" rx="6" fill="#A9DDF3"/>
+          <rect x="66" y="82" width="336" height="13" rx="6" fill="#FEF2F2"/>
+          <rect x="178" y="82" width="168" height="13" rx="6" fill="#A9DDF3"/>
+          <rect x="66" y="101" width="336" height="13" rx="6" fill="#FEF2F2"/>
+          <rect x="178" y="101" width="168" height="13" rx="6" fill="#A9DDF3"/>
+          <rect x="66" y="120" width="336" height="13" rx="6" fill="#FEF2F2"/>
+          <rect x="178" y="120" width="168" height="13" rx="6" fill="#A9DDF3"/>
+          <rect x="66" y="139" width="336" height="13" rx="6" fill="#FEF2F2"/>
+          <rect x="66" y="158" width="336" height="13" rx="6" fill="#FEF2F2"/>
+          <g transform="translate(470 50) scale(1.0)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#CDE8D6"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <g transform="translate(474 112) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#A9DDF3"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#A9DDF3"/></g>
+          <path d="M30 216 L850 216" fill="none"/>
+          <g transform="translate(36 262) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#A9DDF3"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <g transform="translate(312 262) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#CDE8D6"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M592 275 L592 319 C592 331 648 331 648 319 L648 275 Z" fill="#CDE8D6"/><ellipse cx="620.0" cy="275" rx="28.0" ry="9" fill="#FFFFFF"/>
+        </g>
+        <text class="a4aH" x="30" y="28">THE TEST WAREHOUSE, ONE WEEK</text>
+        <text class="a4aS" x="56" y="55" text-anchor="end">Mon</text>
+        <text class="a4aS" x="56" y="74" text-anchor="end">Tue</text>
+        <text class="a4aS" x="56" y="93" text-anchor="end">Wed</text>
+        <text class="a4aS" x="56" y="112" text-anchor="end">Thu</text>
+        <text class="a4aS" x="56" y="131" text-anchor="end">Fri</text>
+        <text class="a4aS" x="56" y="150" text-anchor="end">Sat</text>
+        <text class="a4aS" x="56" y="169" text-anchor="end">Sun</text>
+        <text class="a4aS" x="66" y="194" text-anchor="middle">0:00</text>
+        <text class="a4aS" x="178" y="194" text-anchor="middle">8:00</text>
+        <text class="a4aS" x="346" y="194" text-anchor="middle">20:00</text>
+        <text class="a4aS" x="402" y="194" text-anchor="middle">24:00</text>
+        <text class="a4aR" x="530" y="64">On for nobody</text>
+        <text class="a4aS" x="530" y="82">nights and weekends</text>
+        <text class="a4aB" x="530" y="136">In use</text>
+        <text class="a4aS" x="530" y="154">8:00 to 20:00, five days</text>
+        <text class="a4aR" x="700" y="64">$2,736 a month</text>
+        <text class="a4aB" x="700" y="136">$1,584 a month</text>
+        <text class="a4aH" x="30" y="244">THREE FORMS OF WASTE</text>
+        <text class="a4aB" x="122" y="286">Left on</text>
+        <text class="a4aS" x="122" y="304">test and forecast</text>
+        <text class="a4aS" x="122" y="320">machines</text>
+        <text class="a4aL" x="398" y="286">Too often</text>
+        <text class="a4aS" x="398" y="304">stock numbers,</text>
+        <text class="a4aS" x="398" y="320">24 times a day</text>
+        <text class="a4aL" x="672" y="286">Too much</text>
+        <text class="a4aS" x="672" y="304">a large AI model for</text>
+        <text class="a4aS" x="672" y="320">small work, old copies</text>
+        <text class="a4aN" x="30" y="356">Constructed company. On for 720 hours in a month, needed in 264.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the machine works for people in 37 of every 100 hours</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>Left on<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Many machines cost money because they are on, and not because they work. The Snowflake documentation says it clearly: warehouses "consume credits while running, regardless of whether they are performing any work". A credit is the unit in which Snowflake sends its bill.</p><p>Ask for each machine: in which hours does a person or a job need it? Then let it stop by itself after a few quiet minutes. Amazon's older guide for cost gives an example: a test system used for 40 of the 168 hours in a week has "a potential cost savings of 75%".</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Too often, and too much<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p><strong>Too often:</strong> the stock dashboard was refreshed four times as often since September. Nobody remembers who asked for it. The buyers look at it twice a day.</p><p><strong>Too much:</strong> a large AI model puts labels on reviews, one by one, at once. A small model gets 93 of 100 labels right in the test, and 90 are enough. The work can also wait until night. Claude, OpenAI and Gemini all list half the price for work that is sent as a batch, which means in one large package without hurry.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Old data<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Storage is cheap for one gigabyte, so nobody looks at it. It grows every month, and it never goes down by itself. Most suppliers have a cheaper class for data that people rarely open. Sometimes it is automatic: BigQuery lowers the price of data that nobody has changed for 90 days.</p><p>Check the small print before you move data. Cheaper storage often has a fee for reading, or a minimum time.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>What the specialists do first.</strong> The FinOps Foundation asks people in this work about their plans each year. In 2026 it wrote: "Workload optimization and waste reduction remain the single top current priority for FinOps teams." There were 1,192 answers, from people who already do this work. So after years of practice, they still find waste. It is not a spring clean that you do once. New machines are started every week, and each of them can be forgotten.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers six promises</span>
+      <h2>A cut is finished when the promises still hold</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Every cost was started for a reason, and some reasons are still good. Before you cut, write down what people depend on, with a time or a number. These are your promises. A cut that breaks one is a new problem with a lower bill.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Sunday night trap. The forecast machine stops for the weekend. On Sunday night at 22:00 it should calculate the forecast, but it is off. On Monday morning the kitchen manager has no forecast. The safe plan stops the machine too, but lets it run on Sunday night for 60 dollars a month.">
+        <defs>
+          <filter id="a4bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a4bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a4bB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a4bH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a4bL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a4bN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a4bR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a4bS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a4bSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <g transform="translate(46 48) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#CDE8D6"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M130 86 L216 86" marker-end="url(#a4bAr)"/>
+          <g transform="translate(250 48) scale(1.0)"><rect x="8" y="6" width="38" height="68" fill="#FEF2F2"/><circle cx="39" cy="42" r="2.5"/><path d="M0 74 L54 74"/></g>
+          <path d="M330 86 L416 86" marker-end="url(#a4bAr)"/>
+          <g transform="translate(450 52) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#FEF2F2"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FEF2F2"/></g>
+          <path d="M30 178 L850 178" fill="none"/>
+          <g transform="translate(46 214) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#CDE8D6"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M130 252 L216 252" marker-end="url(#a4bAr)"/>
+          <g transform="translate(250 214) scale(1.0)"><rect x="8" y="6" width="38" height="68"/><path d="M8 6 L28 14 L28 82 L8 74 Z" fill="#A9DDF3"/><path d="M0 74 L54 74"/></g>
+          <path d="M330 252 L416 252" marker-end="url(#a4bAr)"/>
+          <g transform="translate(450 218) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#A9DDF3"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#A9DDF3"/></g>
+        </g>
+        <text class="a4bR" x="30" y="28">STOP IT FOR THE WHOLE WEEKEND</text>
+        <text class="a4bL" x="84" y="142" text-anchor="middle">Friday, 20:00</text>
+        <text class="a4bS" x="84" y="158" text-anchor="middle">off</text>
+        <text class="a4bL" x="278" y="142" text-anchor="middle">Sunday, 22:00</text>
+        <text class="a4bR" x="278" y="158" text-anchor="middle">the forecast cannot start</text>
+        <text class="a4bL" x="472" y="142" text-anchor="middle">Monday, 06:00</text>
+        <text class="a4bR" x="472" y="158" text-anchor="middle">no forecast for the kitchen</text>
+        <text class="a4bH" x="640" y="80">Saved: $5,316</text>
+        <text class="a4bR" x="640" y="100">One promise is broken</text>
+        <text class="a4bB" x="30" y="204">STOP IT, BUT NOT ON SUNDAY NIGHT</text>
+        <text class="a4bL" x="84" y="312" text-anchor="middle">Friday, 20:00</text>
+        <text class="a4bB" x="278" y="312" text-anchor="middle">on for six hours</text>
+        <text class="a4bL" x="472" y="312" text-anchor="middle">forecast is ready</text>
+        <text class="a4bH" x="640" y="246">Saved: $5,256</text>
+        <text class="a4bB" x="640" y="266">All promises are kept</text>
+        <text class="a4bN" x="30" y="342">Constructed. Saved in one month, with the test warehouse and the old trial machine.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - sixty dollars a month is the price of a kept promise</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Write the promise with a number<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>Promise at Pellow</th><th>Who depends on it</th></tr></thead>
+          <tbody>
+            <tr><td>Morning stock report by 07:30</td><td>The kitchens</td></tr>
+            <tr><td>Today's stock numbers at 14:00</td><td>The buyers</td></tr>
+            <tr><td>At least 92 of 100 help answers right</td><td>Customers</td></tr>
+            <tr><td>At least 90 of 100 review labels right</td><td>Marketing</td></tr>
+            <tr><td>Audit logs for 12 months</td><td>The auditors</td></tr>
+            <tr><td>Forecast ready on Monday morning</td><td>The kitchens, the buyers</td></tr>
+          </tbody>
+        </table><p>"The report must be fast" cannot be tested. "By 07:30" can. Ask the person who uses it, and not the person who runs it. Sometimes you learn that the promise is no longer needed. That is the best saving of all.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Half the machine is not half the cost<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The morning report runs on a large machine for 90 minutes. Somebody suggests half the size. The work then takes about twice as long: three hours. Half the price for twice the time is the same amount, and the report arrives at 08:00.</p><p>A smaller machine saves money only when the large one was not busy. Here the better cut is the work itself. One slow query, which is a question to the warehouse, reads far too much data. If it is repaired, the report needs 36 minutes. That saves $648 a month and costs five days of work.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>How to cut safely<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Start with cuts that you can take back in one minute, such as a machine that stops at night. Tell the users before, and watch one full week and one end of the month. Many jobs run only then.</p><p>Deleting is different, because it is final. Pellow could delete everything older than three months and save $1,466 a month. The audit logs must stay for 12 months, so this is not allowed. Moving them saves $735 and breaks nothing.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The cheapest plan of all.</strong> We calculated all 972 plans for constructed Pellow Kitchens. The lowest bill is $13,128. That is even less than in June, with many more orders. It looks like a great success on a slide. It also breaks four of the six promises: no forecast on Monday, old stock numbers for the buyers, more wrong answers for customers, and missing audit logs. Only 144 of the 972 plans keep all six. The best of those costs $2,501 more each month, and nobody has to apologise.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers what comes first</span>
+      <h2>Rank by money, effort and risk</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">You cannot do everything in one week. Put each cut in a simple picture: how much it saves, and how many days it takes. Start where a lot of money needs little work. Leave the difficult ones for later, or for never.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 352" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Savings against days of work. Stopping machines saves 5,256 dollars for 1 day. Refreshing four times a day saves 1,800 for half a day. The medium model saves 2,400 for 2 days, labels 1,738 for 2 days, storage 735 for 2 days. Repairing the query saves 648 for 5 days. Small first saves 3,240 for 8 days.">
+        <defs>
+          <filter id="a4cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a4cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a4cB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a4cH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a4cL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a4cN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a4cS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a4cSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M90 44 L90 268 L800 268" fill="none"/>
+          <circle cx="168" cy="68" r="8" fill="#A9DDF3"/>
+          <circle cx="129" cy="200" r="8" fill="#A9DDF3"/>
+          <circle cx="246" cy="177" r="8" fill="#CDE8D6"/>
+          <circle cx="246" cy="202" r="8" fill="#CDE8D6"/>
+          <circle cx="246" cy="240" r="8" fill="#CDE8D6"/>
+          <circle cx="480" cy="243" r="8" fill="#CDE8D6"/>
+          <circle cx="714" cy="145" r="8" fill="#FFFFFF"/>
+          <rect x="520" y="60" width="330" height="62" rx="6" fill="#F1FAF4"/>
+        </g>
+        <text class="a4cH" x="30" y="28">SAVED IN A MONTH, DOLLARS</text>
+        <text class="a4cS" x="80" y="82" text-anchor="end">5,000</text>
+        <text class="a4cS" x="80" y="158" text-anchor="end">3,000</text>
+        <text class="a4cS" x="80" y="234" text-anchor="end">1,000</text>
+        <text class="a4cS" x="90" y="288" text-anchor="middle">0</text>
+        <text class="a4cS" x="246" y="288" text-anchor="middle">2</text>
+        <text class="a4cS" x="402" y="288" text-anchor="middle">4</text>
+        <text class="a4cS" x="558" y="288" text-anchor="middle">6</text>
+        <text class="a4cS" x="714" y="288" text-anchor="middle">8</text>
+        <text class="a4cS" x="806" y="288" text-anchor="middle">days of work</text>
+        <text class="a4cB" x="182" y="72">Stop machines, not Sunday night</text>
+        <text class="a4cS" x="143" y="204"></text>
+        <text class="a4cB" x="116" y="186">Refresh 4 times</text>
+        <text class="a4cL" x="260" y="181">Help: medium model</text>
+        <text class="a4cL" x="260" y="206">Labels: small, overnight</text>
+        <text class="a4cL" x="260" y="244">Move old data</text>
+        <text class="a4cL" x="494" y="247">Repair the slow query</text>
+        <text class="a4cL" x="700" y="149" text-anchor="end">Help: small model first</text>
+        <text class="a4cB" x="536" y="84">The two blue ones: $7,056 a month</text>
+        <text class="a4cS" x="536" y="104">for one and a half days of work</text>
+        <text class="a4cN" x="30" y="318">Constructed savings and days. The two ways for the help assistant exclude each other: choose one.</text>
+        <text class="a4cN" x="30" y="338">Each saving is calculated alone, against the bill of November.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - two small jobs bring more than half of the plan</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Months to pay back<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>A day of work costs money too. Pellow counts $500 for a day. Divide the cost of the work by the saving in a month:</p><table class="clean">
+          <thead><tr><th>Cut</th><th>Work</th><th>Saved in a month</th><th>Pays back after</th></tr></thead>
+          <tbody>
+            <tr><td>Stop machines, not Sunday night</td><td>$500</td><td>$5,256</td><td>3 days</td></tr>
+            <tr><td>Move old data</td><td>$1,000</td><td>$735</td><td>6 weeks</td></tr>
+            <tr><td>Repair the slow query</td><td>$2,500</td><td>$648</td><td>4 months</td></tr>
+          </tbody>
+        </table><p>All three are worth it over a year. But they do not have the same place in the queue. How to present such numbers for a large project is in <a href="https://phoebefu6.github.io/learn-business-cases-roi-with-phoebe/">Business Cases &amp; ROI</a>.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>The do not cut list<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Write down what you will leave alone, and why. It is the part of your list that builds trust.</p><table class="clean">
+          <thead><tr><th>Leave alone</th><th>Reason</th></tr></thead>
+          <tbody>
+            <tr><td>Company dashboards, $2,640</td><td>Four teams use them every working day</td></tr>
+            <tr><td>Order data pipeline, $2,160</td><td>Everything else reads from it</td></tr>
+            <tr><td>Security and monitoring, $1,100</td><td>It finds the next problem before a customer does</td></tr>
+          </tbody>
+        </table><p>When people see that their report is safe, they tell you where the waste is. They always knew.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>When the cheaper model is the wrong cut<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The lowest bill that keeps all promises uses a small AI model first, and a large one for difficult questions. It saves $840 a month more than the medium model, and needs six more days of work.</p><p>Session 3 showed the other side. With wrong answers included, the medium model has the lower total at $4 for a phone call. So Pellow takes the medium one. The bill is a little higher, and the company pays less.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Fewer hours, the same people.</strong> At constructed Pellow Kitchens, the head of data did the two quick cuts first. They took a day and a half, and $7,056 a month was gone from the bill. Then they told the finance partner, with the date and the line on the bill. The next request was easier. Finance agreed to five days for the slow query, because the first promise had come true.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>The Doubled Bill</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">First lower Pellow's bill in the exercise. Then write the list for your own bill. Bring your bill map from session 1, and the owners from session 2.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 246" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four steps: make six choices, watch six promises, take the lowest bill that keeps them, then write your own savings list with a part for what you will not cut.">
+        <defs>
+          <filter id="a4dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="12" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a4dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a4dB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a4dL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a4dN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a4dS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a4dSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <g transform="translate(36 40) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#CDE8D6"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <g transform="translate(106 40) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#A9DDF3"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M190 84 L240 84" marker-end="url(#a4dAr)"/>
+          <g transform="translate(258 56) scale(1.0)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#A9DDF3"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <g transform="translate(310 56) scale(1.0)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#FEF2F2"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <g transform="translate(362 56) scale(1.0)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#A9DDF3"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <path d="M428 84 L478 84" marker-end="url(#a4dAr)"/>
+          <path d="M500 34 L576 34 L592 50 L592 146 L500 146 Z" fill="#A9DDF3"/><path d="M576 34 L576 50 L592 50"/><path d="M512 64 L580 64" stroke="#47594E" stroke-width="1.4"/><path d="M512 77 L566 77" stroke="#47594E" stroke-width="1.4"/><path d="M512 90 L580 90" stroke="#47594E" stroke-width="1.4"/><path d="M512 103 L566 103" stroke="#47594E" stroke-width="1.4"/><path d="M512 116 L580 116" stroke="#47594E" stroke-width="1.4"/>
+          <path d="M610 84 L660 84" marker-end="url(#a4dAr)"/>
+          <g transform="translate(690 48) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CDE8D6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CDE8D6"/></g>
+          <g transform="translate(750 48) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#A9DDF3"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#A9DDF3"/></g>
+        </g>
+        <text class="a4dL" x="106" y="178" text-anchor="middle">Six choices</text>
+        <text class="a4dS" x="106" y="196" text-anchor="middle">8 min</text>
+        <text class="a4dL" x="334" y="178" text-anchor="middle">Watch the promises</text>
+        <text class="a4dS" x="334" y="196" text-anchor="middle">with every click</text>
+        <text class="a4dB" x="546" y="178" text-anchor="middle">Your savings list</text>
+        <text class="a4dS" x="546" y="196" text-anchor="middle">10 min</text>
+        <text class="a4dL" x="744" y="178" text-anchor="middle">A hard question</text>
+        <text class="a4dS" x="744" y="196" text-anchor="middle">4 min</text>
+        <text class="a4dN" x="30" y="232">Red means that somebody will call you on Monday.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - lower the bill, keep the promises, write the list</figcaption>
+    </figure>
+
+    <div id="fin-bench" data-mode="cuts"></div>
+    <noscript><p>The exercise needs JavaScript. The figures above show its main result.</p></noscript>
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Lower the bill.</strong> Eight minutes. Change one choice at a time. Read the promises after each click. Your aim is the lowest bill with all six promises kept. Write down the order in which you made the cuts.</p>
+        <div class="prompt-box good"><span class="label">★ The best plan for the bill, after you have tried</span>Machines       stop, but not on Sunday night     5,256
+Help           small first, then large           3,240
+Refresh        4 times a day                     1,800
+Labels         small model, overnight            1,738
+Old data       move to cheaper storage             735
+Report         repair the slow query               648
+Saved                                           13,417
+New bill                                        15,629
+
+Pellow chose the medium model for the help assistant:
+bill 16,469, saved 12,577, and 6 days less work.</div>
+      </div>
+      <div class="step">
+        <p><strong>Write your own list.</strong> Seven minutes. Look at your bill map. For each large line, ask the three questions: is it left on, is it too often, is it too much? Write three to six cuts, with an amount. A careful guess is fine. Mark it as a guess. The sheet "Savings" in <a href="../starter/finops-workbook.xlsx" download>the workbook</a> calculates the rest.</p>
+        <div class="prompt-box good"><span class="label">★ Pellow's savings list</span>Cut                     Saved   Days  Owner       Promise
+Stop machines           5,256   1     Data        Monday
+Refresh 4 times         1,800   0.5   Operations  14:00
+Help: medium model      2,400   2     Care        92 of 100
+Labels: small, night    1,738   2     Marketing   90 of 100
+Move old data             735   2     Data        12 months
+Repair slow query         648   5     Operations  07:30
+Total                  12,577   12.5</div>
+      </div>
+      <div class="step">
+        <p><strong>Write what you will not cut.</strong> Three minutes. Two or three lines, each with a reason that a user would agree with. If you cannot find a reason, the line belongs in the first list.</p>
+      </div>
+      <div class="step">
+        <p><strong>Ask for the hard question.</strong> Four minutes. A partner plays a person who depends on one of your lines. They ask, "What happens to me on the last day of the month?" If you do not know, write the question next to the cut, and find out before you make it.</p>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A list without people</span>Reduce warehouse size by 50%.
+Delete old data.
+Move to the cheapest model.
+Target: 30% less by the end of the quarter.
+
+Who notices on Monday? What stops working?
+Who can take it back, and how fast?</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 5</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Make the easiest cut on your list, one that you can take back in a minute. Tell the users first. Watch it for one week.</li>
+      <li>Ask one user for each promise: "By when do you need it, and what happens if it is late?" Correct your list.</li>
+      <li>Find one job that runs only on weekends or at the end of the month. Check that none of your cuts stops it.</li>
+      <li>Write down for one week which machines run at night. You need this picture in session 5, before you sign anything for a year.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and session 4 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="1">
+      <p class="qtext">1 · A report runs for one hour on a large machine, and the machine is busy the whole time. A colleague wants to use a machine of half the size. What do you expect?</p>
+      <button class="qopt" type="button">A · About half the cost, because the machine is smaller</button>
+      <button class="qopt" type="button">B · About the same cost, and the report is ready later</button>
+      <button class="qopt" type="button">C · About double the cost, because it runs longer</button>
+      <button class="qopt" type="button">D · A lower cost, as long as nobody else uses it</button>
+      <p class="qwhy">Half the price for about twice the time is the same amount. A smaller machine helps when the large one was waiting. If it was busy, reduce the work: read less data, or repair the slow part.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">2 · You have one week. Which cut comes first?</p>
+      <button class="qopt" type="button">A · Saves $3,240 a month, 8 days of work, answers may get worse</button>
+      <button class="qopt" type="button">B · Saves $1,466 a month, 1 day of work, deletes data for ever</button>
+      <button class="qopt" type="button">C · Saves $648 a month, 5 days of work, nobody notices</button>
+      <button class="qopt" type="button">D · Saves $1,800 a month, half a day, can be taken back at once</button>
+      <p class="qwhy">It brings a lot for little work, and you can undo it in a minute. The first does not fit in the week. The second is final, so it needs more care. The third is good work for a later week.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="0">
+      <p class="qtext">3 · Your plan has the lowest bill of all. Two users say that their report now arrives too late. What does this mean?</p>
+      <button class="qopt" type="button">A · The plan is not finished, because a promise is broken</button>
+      <button class="qopt" type="button">B · The plan is right, and the users must adapt</button>
+      <button class="qopt" type="button">C · The plan is right if finance has approved it</button>
+      <button class="qopt" type="button">D · The users should pay for the report themselves</button>
+      <p class="qwhy">The lowest bill is easy to reach if nothing has to work. Put back the part that they need, and look at the new total. If the report is not worth its cost, decide that with the users, and then stop it openly.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">All 972 plans and their numbers</span><span class="note">Calculated in the page. A separate Python program gives the same results. The company is constructed</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Waste is still the first priority</span><span class="note">FinOps Foundation, State of FinOps 2026. The people who answer already work with FinOps</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Running costs money, with or without work</span><span class="note">Snowflake documentation, compute cost, read December 2026</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">40 of 168 hours</span><span class="note">Amazon Web Services, Well-Architected, cost pillar. The page is marked as historical</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Half price for batches</span><span class="note">Price pages of Anthropic, OpenAI and Google, read 17 December 2026</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Cheaper storage after 90 days</span><span class="note">Google Cloud, BigQuery prices, read December 2026</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Pellow Kitchens, its promises and days of work</span><span class="note">Constructed for teaching</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Session 4 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>Left on, too often, too much</b><span>Three forms of waste. Look for each one.</span></div>
+      <div class="cheat-item"><b>Promise with a number</b><span>"By 07:30" can be tested. "Fast" cannot.</span></div>
+      <div class="cheat-item"><b>Half size, double time</b><span>The same cost, if the machine was busy.</span></div>
+      <div class="cheat-item"><b>Easy money first</b><span>Much saved, little work, quick to undo.</span></div>
+      <div class="cheat-item"><b>Do not cut</b><span>Write it down, with the reason.</span></div>
+      <div class="cheat-item"><b>Deleting is final</b><span>Move old data first, and check the rules.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>The waste is gone, and the bill shows what you really need. Now you can look at discounts. Session 5 asks if you should promise a supplier to pay for a whole year.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Session 4 of 6 · learn-finops-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="a3-what-does-one-answer-cost.html">← Prev: What does one answer cost?</a> &nbsp;·&nbsp; <a href="a5-commit-or-stay-flexible.html">Next: Commit, or stay flexible? →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/bill-data.js?v=1"></script>
+<script src="../assets/bill-live.js?v=1"></script>
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

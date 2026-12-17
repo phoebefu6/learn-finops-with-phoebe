@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 3 of 6. Divide the bill by what people get: the cost of one report, one AI answer and one order. Then add what a wrong answer costs.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="What does one answer cost? - learn finops with phoebe">
+<meta property="og:description" content="Session 3 of 6. Divide the bill by what people get: the cost of one report, one AI answer and one order. Then add what a wrong answer costs.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-finops-with-phoebe/courses/a3-what-does-one-answer-cost.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-finops-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What does one answer cost? - learn finops with phoebe">
+<meta name="twitter:description" content="Session 3 of 6. Divide the bill by what people get: the cost of one report, one AI answer and one order. Then add what a wrong answer costs.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-finops-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Session 3 · What does one answer cost? - learn finops with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-finops-with-phoebe</a> / Session 3 of 6</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">FinOps for Data &amp; AI Leaders · Session 3 of 6</div>
+    <h1>What does <span class="accent">one answer</span> cost?</h1>
+    <p class="sub">A total tells you how much you pay. It does not tell you if that is a lot. $4,800 for an AI helper can be cheap or expensive. It depends on how many answers people got, and how many of them were right. Today you divide the cost by something that people recognise.</p>
+    <div class="chip-row">
+      <span class="chip level">🟡 Intermediate</span>
+      <span class="chip audience">Leaders who pay for reports and AI helpers</span>
+      <span class="chip audience">No code needed</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · Unit cost, one answer, a wrong answer</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: three unit costs</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">In session 2 each team got its own page, with its cost and what it got. Now you put these two numbers together. The example is still <strong>Pellow Kitchens, a constructed meal-kit company</strong> with a bill of $29,046 in November 2026. Its help assistant is an AI model that answers questions from customers, 240,000 in a month. The company, its test results and its phone calls are made up. The AI prices are real, read on 17 December 2026. A token is a short piece of text, about four characters, and AI models charge for each one.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> Three unit costs, each with its formula and one sentence about what could make it wrong. A unit cost is the cost divided by what people get, such as one report, one answer or one order.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers the unit cost</span>
+      <h2>Divide the cost by what people get</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">The morning stock report at Pellow costs $1,080 a month. There are 30 reports in a month. So one report costs $36. Now the kitchen manager can answer a useful question: is it worth $36 to see the stock before the day begins?</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 352" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A bill of 1,080 dollars is divided by 30 morning reports. One report costs 36 dollars. Below, the company dashboards: the total rises from 2,400 dollars in June to 2,640 in November, while the cost for each order falls from 4.6 cents to 3.8 cents.">
+        <defs>
+          <filter id="a3aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a3aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a3aB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a3aH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a3aL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a3aN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a3aSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M50 48 L112 48 L128 64 L128 144 L50 144 Z" fill="#CDE8D6"/><path d="M112 48 L112 64 L128 64"/><path d="M62 78 L116 78" stroke="#47594E" stroke-width="1.4"/><path d="M62 91 L102 91" stroke="#47594E" stroke-width="1.4"/><path d="M62 104 L116 104" stroke="#47594E" stroke-width="1.4"/><path d="M62 117 L102 117" stroke="#47594E" stroke-width="1.4"/><path d="M62 130 L116 130" stroke="#47594E" stroke-width="1.4"/>
+          <path d="M250 48 L264 48 L270 54 L270 74 L250 74 Z" fill="#CDE8D6"/>
+          <path d="M278 48 L292 48 L298 54 L298 74 L278 74 Z" fill="#CDE8D6"/>
+          <path d="M306 48 L320 48 L326 54 L326 74 L306 74 Z" fill="#CDE8D6"/>
+          <path d="M334 48 L348 48 L354 54 L354 74 L334 74 Z" fill="#CDE8D6"/>
+          <path d="M362 48 L376 48 L382 54 L382 74 L362 74 Z" fill="#CDE8D6"/>
+          <path d="M390 48 L404 48 L410 54 L410 74 L390 74 Z" fill="#CDE8D6"/>
+          <path d="M418 48 L432 48 L438 54 L438 74 L418 74 Z" fill="#CDE8D6"/>
+          <path d="M446 48 L460 48 L466 54 L466 74 L446 74 Z" fill="#CDE8D6"/>
+          <path d="M474 48 L488 48 L494 54 L494 74 L474 74 Z" fill="#CDE8D6"/>
+          <path d="M502 48 L516 48 L522 54 L522 74 L502 74 Z" fill="#CDE8D6"/>
+          <path d="M250 82 L264 82 L270 88 L270 108 L250 108 Z" fill="#CDE8D6"/>
+          <path d="M278 82 L292 82 L298 88 L298 108 L278 108 Z" fill="#CDE8D6"/>
+          <path d="M306 82 L320 82 L326 88 L326 108 L306 108 Z" fill="#CDE8D6"/>
+          <path d="M334 82 L348 82 L354 88 L354 108 L334 108 Z" fill="#CDE8D6"/>
+          <path d="M362 82 L376 82 L382 88 L382 108 L362 108 Z" fill="#CDE8D6"/>
+          <path d="M390 82 L404 82 L410 88 L410 108 L390 108 Z" fill="#CDE8D6"/>
+          <path d="M418 82 L432 82 L438 88 L438 108 L418 108 Z" fill="#CDE8D6"/>
+          <path d="M446 82 L460 82 L466 88 L466 108 L446 108 Z" fill="#CDE8D6"/>
+          <path d="M474 82 L488 82 L494 88 L494 108 L474 108 Z" fill="#CDE8D6"/>
+          <path d="M502 82 L516 82 L522 88 L522 108 L502 108 Z" fill="#CDE8D6"/>
+          <path d="M250 116 L264 116 L270 122 L270 142 L250 142 Z" fill="#CDE8D6"/>
+          <path d="M278 116 L292 116 L298 122 L298 142 L278 142 Z" fill="#CDE8D6"/>
+          <path d="M306 116 L320 116 L326 122 L326 142 L306 142 Z" fill="#CDE8D6"/>
+          <path d="M334 116 L348 116 L354 122 L354 142 L334 142 Z" fill="#CDE8D6"/>
+          <path d="M362 116 L376 116 L382 122 L382 142 L362 142 Z" fill="#CDE8D6"/>
+          <path d="M390 116 L404 116 L410 122 L410 142 L390 142 Z" fill="#CDE8D6"/>
+          <path d="M418 116 L432 116 L438 122 L438 142 L418 142 Z" fill="#CDE8D6"/>
+          <path d="M446 116 L460 116 L466 122 L466 142 L446 142 Z" fill="#CDE8D6"/>
+          <path d="M474 116 L488 116 L494 122 L494 142 L474 142 Z" fill="#CDE8D6"/>
+          <path d="M502 116 L516 116 L522 122 L522 142 L502 142 Z" fill="#CDE8D6"/>
+          <path d="M552 96 L640 96" marker-end="url(#a3aAr)"/>
+          <path d="M668 48 L730 48 L746 64 L746 144 L668 144 Z" fill="#A9DDF3"/><path d="M730 48 L730 64 L746 64"/><path d="M680 78 L734 78" stroke="#47594E" stroke-width="1.4"/><path d="M680 91 L720 91" stroke="#47594E" stroke-width="1.4"/><path d="M680 104 L734 104" stroke="#47594E" stroke-width="1.4"/><path d="M680 117 L720 117" stroke="#47594E" stroke-width="1.4"/><path d="M680 130 L734 130" stroke="#47594E" stroke-width="1.4"/>
+          <path d="M30 204 L850 204" fill="none"/>
+          <rect x="92" y="244" width="216" height="22" rx="6" fill="#CDE8D6"/>
+          <rect x="92" y="276" width="238" height="22" rx="6" fill="#CDE8D6"/>
+          <path d="M440 218 L440 306" fill="none" stroke-dasharray="6 5"/>
+          <rect x="532" y="244" width="230" height="22" rx="6" fill="#CDE8D6"/>
+          <rect x="532" y="276" width="190" height="22" rx="6" fill="#A9DDF3"/>
+        </g>
+        <text class="a3aH" x="30" y="28">THE MORNING STOCK REPORT IN NOVEMBER</text>
+        <text class="a3aL" x="89" y="166" text-anchor="middle">The cost</text>
+        <text class="a3aH" x="89" y="184" text-anchor="middle">$1,080</text>
+        <text class="a3aL" x="190" y="102" text-anchor="middle">divided by</text>
+        <text class="a3aL" x="386" y="166" text-anchor="middle">What people get</text>
+        <text class="a3aH" x="386" y="184" text-anchor="middle">30 reports</text>
+        <text class="a3aL" x="707" y="166" text-anchor="middle">One report</text>
+        <text class="a3aB" x="707" y="184" text-anchor="middle">$36</text>
+        <text class="a3aH" x="30" y="230">THE COMPANY DASHBOARDS: TOTAL</text>
+        <text class="a3aL" x="80" y="259" text-anchor="end">June</text>
+        <text class="a3aL" x="318" y="259">$2,400</text>
+        <text class="a3aL" x="80" y="291" text-anchor="end">Nov</text>
+        <text class="a3aH" x="340" y="291">$2,640, up</text>
+        <text class="a3aB" x="470" y="230">THE SAME, FOR EACH ORDER</text>
+        <text class="a3aL" x="520" y="259" text-anchor="end">June</text>
+        <text class="a3aL" x="772" y="259">4.6 cents</text>
+        <text class="a3aL" x="520" y="291" text-anchor="end">Nov</text>
+        <text class="a3aB" x="732" y="291">3.8 cents, down</text>
+        <text class="a3aN" x="30" y="338">Constructed bill. Orders grew from 52,000 to 70,000 in the same time.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - a total can rise while each unit gets cheaper</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>Choose a unit that a user knows<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>"Cost for each unit-hour" is correct, but it helps only a technician. A unit-hour is one unit of computing power, running for one hour. Choose something that a customer or a colleague receives.</p><table class="clean">
+          <thead><tr><th>Cost</th><th>Weak unit</th><th>Better unit</th><th>At Pellow</th></tr></thead>
+          <tbody>
+            <tr><td>Morning stock report</td><td>One unit-hour</td><td>One report</td><td>$36</td></tr>
+            <tr><td>Help assistant</td><td>One million tokens</td><td>One answer</td><td>2 cents</td></tr>
+            <tr><td>The whole bill</td><td>One machine</td><td>One order</td><td>41 cents</td></tr>
+          </tbody>
+        </table><p>A test for your unit: say it to somebody outside your team. If they ask what it is, choose another one.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>What the number tells you<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p><strong>The trend.</strong> The whole bill was 27 cents for each order in June, and 41 cents in November. Orders grew, so a higher total was normal. A higher cost for each order was not.</p><p><strong>The surprise.</strong> One morning report cost $21.60 in June and $36 in November. It is the same report, at the same time of day. Something behind it became slower. You will meet it again in session 4.</p><p>The total of the dashboards went up too, by $240. But each order carries less of it. This is healthy growth, and it needs no meeting.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Which costs belong in it?<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>You can count only the direct cost, or add a part of the shared costs. Both are correct. The $36 for a report is direct: it has no part of the network or the support plan in it. The 41 cents for an order have everything in them.</p><p>Write next to the number what is inside. Never compare a direct cost with a full one. And keep the same method each month, so that you can trust the trend.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>What others count.</strong> The FinOps Foundation, a membership organisation for this work, describes the idea like this: "Unit Economics brings together what an organization spends on technology and the value that technology spending creates." Its examples are "cost per tenant, cost per transaction, cost to serve, cost per case resolved." A tenant is one customer company on a shared system. Look at the last example. It does not say "cost per case". It counts only the cases that were solved. This one word changes the number, and part 3 shows how much.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers the cost of one answer</span>
+      <h2>Text in, text out, and two prices</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">An AI model has two prices: one for the text it reads, and one for the text it writes. For one answer at Pellow, the model reads about 3,500 tokens. That is the question, the rules and the customer's order. It writes about 300 tokens. With a large model, this costs 2 cents.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 372" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A phone sends 3,500 tokens into the model, for 1.40 cents. The model writes 300 tokens, for 0.60 cents. One answer costs 2.00 cents. The answer is 8 percent of the text but 30 percent of the cost. With the same text, a medium model costs 1.00 cent and a small one 0.05 cents.">
+        <defs>
+          <filter id="a3bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a3bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a3bB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a3bH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a3bL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a3bN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a3bS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+          .a3bV { font: 800 18px Inter, sans-serif; fill: #14532D; }
+        </style>
+        <g filter="url(#a3bSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="60" y="44" width="62" height="104" rx="11" fill="#CDE8D6"/><path d="M82.0 139 L100.0 139"/>
+          <path d="M152 96 L316 96" marker-end="url(#a3bAr)"/>
+          <g transform="translate(338 60) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#A9DDF3"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M430 96 L594 96" marker-end="url(#a3bAr)"/>
+          <path d="M622 48 L676 48 L692 64 L692 140 L622 140 Z" fill="#CDE8D6"/><path d="M676 48 L676 64 L692 64"/><path d="M634 78 L680 78" stroke="#47594E" stroke-width="1.4"/><path d="M634 91 L666 91" stroke="#47594E" stroke-width="1.4"/><path d="M634 104 L680 104" stroke="#47594E" stroke-width="1.4"/><path d="M634 117 L666 117" stroke="#47594E" stroke-width="1.4"/>
+          <path d="M30 208 L850 208" fill="none"/>
+          <rect x="92" y="248" width="249" height="24" rx="6" fill="#CDE8D6"/>
+          <rect x="341" y="248" width="21" height="24" rx="6" fill="#A9DDF3"/>
+          <rect x="92" y="286" width="189" height="24" rx="6" fill="#CDE8D6"/>
+          <rect x="281" y="286" width="81" height="24" rx="6" fill="#A9DDF3"/>
+          <path d="M480 222 L480 334" fill="none" stroke-dasharray="6 5"/>
+          <rect x="578" y="248" width="180" height="22" rx="6" fill="#CDE8D6"/>
+          <rect x="578" y="280" width="90" height="22" rx="6" fill="#CDE8D6"/>
+          <rect x="578" y="312" width="5" height="22" rx="6" fill="#CDE8D6"/>
+        </g>
+        <text class="a3bH" x="30" y="28">ONE ANSWER WITH A LARGE MODEL</text>
+        <text class="a3bL" x="91" y="172" text-anchor="middle">The question</text>
+        <text class="a3bS" x="91" y="188" text-anchor="middle">with rules and order</text>
+        <text class="a3bL" x="234" y="80" text-anchor="middle">3,500 tokens in</text>
+        <text class="a3bB" x="234" y="120" text-anchor="middle">1.40 cents</text>
+        <text class="a3bL" x="373" y="172" text-anchor="middle">The model</text>
+        <text class="a3bS" x="373" y="188" text-anchor="middle">reads, then writes</text>
+        <text class="a3bL" x="512" y="80" text-anchor="middle">300 tokens out</text>
+        <text class="a3bB" x="512" y="120" text-anchor="middle">0.60 cents</text>
+        <text class="a3bL" x="657" y="172" text-anchor="middle">The answer</text>
+        <text class="a3bV" x="780" y="92" text-anchor="middle">2.00 cents</text>
+        <text class="a3bS" x="780" y="112" text-anchor="middle">for one answer</text>
+        <text class="a3bH" x="30" y="234">THE TEXT, AND WHAT IT COSTS</text>
+        <text class="a3bL" x="80" y="264" text-anchor="end">Text</text>
+        <text class="a3bS" x="372" y="264">8% is output</text>
+        <text class="a3bL" x="80" y="302" text-anchor="end">Cost</text>
+        <text class="a3bB" x="372" y="302">30% is output</text>
+        <text class="a3bH" x="510" y="234">THREE SIZES, THE SAME TEXT</text>
+        <text class="a3bL" x="566" y="264" text-anchor="end">Large</text>
+        <text class="a3bL" x="768" y="264">2.00 cents</text>
+        <text class="a3bL" x="566" y="296" text-anchor="end">Medium</text>
+        <text class="a3bL" x="678" y="296">1.00 cent</text>
+        <text class="a3bL" x="566" y="328" text-anchor="end">Small</text>
+        <text class="a3bL" x="593" y="328">0.05 cents</text>
+        <text class="a3bN" x="30" y="360">Prices read on 17 December 2026. The length of the texts is constructed.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - a short answer is a small part of the text and a large part of the cost</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>The formula, step by step<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Prices are written for one million tokens. So you multiply, and then divide by a million.</p><table class="clean">
+          <thead><tr><th>Step</th><th>Calculation</th><th>Result</th></tr></thead>
+          <tbody>
+            <tr><td>Text in</td><td>3,500 times $4, divided by 1,000,000</td><td>$0.014</td></tr>
+            <tr><td>Text out</td><td>300 times $20, divided by 1,000,000</td><td>$0.006</td></tr>
+            <tr><td>One answer</td><td>$0.014 plus $0.006</td><td>$0.02, or 2 cents</td></tr>
+            <tr><td>The month</td><td>240,000 times $0.02</td><td>$4,800</td></tr>
+          </tbody>
+        </table><p>The last line is the same amount as on the bill. Always do this check. If your result is far from the bill, a part is missing, such as a second model that you did not know about.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Three sizes, and more than one seller<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>These are list prices for one million tokens, read on 17 December 2026. In each size, at least two models have the same price.</p><table class="clean">
+          <thead><tr><th>Size</th><th>In</th><th>Out</th><th>Models at this price</th></tr></thead>
+          <tbody>
+            <tr><td>Large</td><td>$4.00</td><td>$20.00</td><td>Claude Opus 5.5, Gemini 4 Carbon</td></tr>
+            <tr><td>Medium</td><td>$2.00</td><td>$10.00</td><td>Claude Sonnet 5.5, OpenAI gpt-6.2-sol</td></tr>
+            <tr><td>Small</td><td>$0.10</td><td>$0.50</td><td>Claude Haiku 5.5 for requests up to 100,000 tokens, OpenAI gpt-6-luna</td></tr>
+          </tbody>
+        </table><p>"Large" and "small" are our words for the price. The same price does not mean the same quality, so test both. In all three rows, output costs five times as much as input.</p><p>All three sellers list half the price for a batch. A batch is a large package of work that can wait, for example until the morning. A customer who waits for an answer cannot be in a batch. Labels for reviews can.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>How to make one answer cheaper<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>There are two ways without a change of model. The first is to send less text. How to choose what the model needs is the subject of <a href="https://phoebefu6.github.io/learn-context-engineering-with-phoebe/">Context Engineering</a>. The second is to use the machine better, for example to store text that is sent again and again. That is explained in <a href="https://phoebefu6.github.io/learn-llm-inference-with-phoebe/">LLM Inference</a>.</p><p>Use the formula to see what it brings. With the large model, 1,000 tokens less input save 0.4 cents for each answer, or $960 a month. An answer that is 100 tokens shorter saves 0.2 cents, or $480 a month.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>One page more for every question.</strong> At constructed Pellow Kitchens, somebody wanted to add all the delivery rules to each question. "It is only one page," they said. The person who runs the help assistant counted about 1,000 tokens. Then they did the formula: 1,000 times $4, divided by a million, times 240,000 questions. The page would cost $960 a month. Most customers do not ask about delivery. So they now send the page only with the questions that need it. Nobody had to say no. The formula took two minutes.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers the cost of a wrong answer</span>
+      <h2>A wrong answer has a price too</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">A customer who gets a wrong answer does not always give up. Some of them call. At Pellow, one wrong answer in ten becomes a phone call, and a person has to take it. This cost is not on the AI bill. It is on the bill of another team, so it is easy to forget.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 346" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="On the left, ten wrong answers lead to one phone call that costs 4 dollars. On the right, bill and calls for each way to answer: large model 8,640 dollars with 96 of 100 right, medium 8,160 with 94, small 15,480 with 84, small first 8,280 with 93. The small model has a bill of only 120 dollars, and the highest total.">
+        <defs>
+          <filter id="a3cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="10" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a3cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a3cB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a3cH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a3cL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a3cN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a3cR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a3cS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a3cSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 52 L58 52 L64 58 L64 82 L40 82 Z" fill="#FEF2F2"/>
+          <path d="M74 52 L92 52 L98 58 L98 82 L74 82 Z" fill="#FEF2F2"/>
+          <path d="M108 52 L126 52 L132 58 L132 82 L108 82 Z" fill="#FEF2F2"/>
+          <path d="M142 52 L160 52 L166 58 L166 82 L142 82 Z" fill="#FEF2F2"/>
+          <path d="M176 52 L194 52 L200 58 L200 82 L176 82 Z" fill="#FEF2F2"/>
+          <path d="M40 92 L58 92 L64 98 L64 122 L40 122 Z" fill="#FEF2F2"/>
+          <path d="M74 92 L92 92 L98 98 L98 122 L74 122 Z" fill="#FEF2F2"/>
+          <path d="M108 92 L126 92 L132 98 L132 122 L108 122 Z" fill="#FEF2F2"/>
+          <path d="M142 92 L160 92 L166 98 L166 122 L142 122 Z" fill="#FEF2F2"/>
+          <path d="M176 92 L194 92 L200 98 L200 122 L176 122 Z" fill="#FEF2F2"/>
+          <path d="M212 86 L256 86" marker-end="url(#a3cAr)"/>
+          <rect x="272" y="48" width="44" height="78" rx="11" fill="#FEF2F2"/><path d="M285.0 117 L303.0 117"/>
+          <path d="M294 162 L294 190" fill="none" marker-end="url(#a3cAr)"/>
+          <g transform="translate(246 200) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CDE8D6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CDE8D6"/></g>
+          <g transform="translate(298 200) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CDE8D6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CDE8D6"/></g>
+          <path d="M50 196 L100 196 L116 212 L116 278 L50 278 Z" fill="#A9DDF3"/><path d="M100 196 L100 212 L116 212"/><path d="M62 226 L104 226" stroke="#47594E" stroke-width="1.4"/><path d="M62 239 L90 239" stroke="#47594E" stroke-width="1.4"/><path d="M62 252 L104 252" stroke="#47594E" stroke-width="1.4"/><path d="M62 265 L90 265" stroke="#47594E" stroke-width="1.4"/>
+          <path d="M378 30 L378 310" fill="none" stroke-dasharray="6 5"/>
+          <rect x="504" y="50" width="84" height="26" rx="6" fill="#A9DDF3"/>
+          <rect x="588" y="50" width="67" height="26" rx="6" fill="#FEF2F2"/>
+          <rect x="504" y="104" width="42" height="26" rx="6" fill="#A9DDF3"/>
+          <rect x="546" y="104" width="101" height="26" rx="6" fill="#FEF2F2"/>
+          <rect x="504" y="158" width="4" height="26" rx="6" fill="#A9DDF3"/>
+          <rect x="508" y="158" width="269" height="26" rx="6" fill="#FEF2F2"/>
+          <rect x="504" y="212" width="27" height="26" rx="6" fill="#A9DDF3"/>
+          <rect x="531" y="212" width="118" height="26" rx="6" fill="#FEF2F2"/>
+          <rect x="404" y="268" width="24" height="14" rx="6" fill="#A9DDF3"/>
+          <rect x="504" y="268" width="24" height="14" rx="6" fill="#FEF2F2"/>
+        </g>
+        <text class="a3cH" x="30" y="28">WHAT HAPPENS AFTER A WRONG ANSWER</text>
+        <text class="a3cL" x="120" y="150" text-anchor="middle">10 wrong answers</text>
+        <text class="a3cL" x="294" y="150" text-anchor="middle">1 call</text>
+        <text class="a3cR" x="294" y="288" text-anchor="middle">time of a person: $4</text>
+        <text class="a3cB" x="83" y="298" text-anchor="middle">The AI bill</text>
+        <text class="a3cS" x="83" y="314" text-anchor="middle">does not show it</text>
+        <text class="a3cH" x="404" y="28">BILL AND CALLS IN A MONTH, WITH CALLS AT $4</text>
+        <text class="a3cH" x="492" y="62" text-anchor="end">Large</text>
+        <text class="a3cS" x="492" y="78" text-anchor="end">96 of 100 right</text>
+        <text class="a3cH" x="663" y="68">$8,640</text>
+        <text class="a3cH" x="492" y="116" text-anchor="end">Medium</text>
+        <text class="a3cS" x="492" y="132" text-anchor="end">94 of 100 right</text>
+        <text class="a3cH" x="655" y="122">$8,160</text>
+        <text class="a3cB" x="492" y="170" text-anchor="end">Small</text>
+        <text class="a3cS" x="492" y="186" text-anchor="end">84 of 100 right</text>
+        <text class="a3cH" x="785" y="176">$15,480</text>
+        <text class="a3cH" x="492" y="224" text-anchor="end">Small first</text>
+        <text class="a3cS" x="492" y="240" text-anchor="end">93 of 100 right</text>
+        <text class="a3cH" x="657" y="230">$8,280</text>
+        <text class="a3cS" x="436" y="280">AI bill</text>
+        <text class="a3cS" x="536" y="280">phone calls after wrong answers</text>
+        <text class="a3cS" x="404" y="308">Small first: 30 of 100 questions go on to the large model.</text>
+        <text class="a3cN" x="30" y="336">Constructed test and calls, real AI prices. 240,000 answers in a month.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the model with the lowest bill has the highest total</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>From a wrong answer to dollars<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Take the small model. Its AI bill is $120 a month. That looks like a wonderful number.</p><table class="clean">
+          <thead><tr><th>Step</th><th>Calculation</th><th>Result</th></tr></thead>
+          <tbody>
+            <tr><td>Wrong answers</td><td>16 of 100, with 240,000 answers</td><td>38,400</td></tr>
+            <tr><td>Phone calls</td><td>One in ten</td><td>3,840</td></tr>
+            <tr><td>Cost of the calls</td><td>3,840 times $4</td><td>$15,360</td></tr>
+            <tr><td>Bill and calls</td><td>$120 plus $15,360</td><td>$15,480</td></tr>
+          </tbody>
+        </table><p>The large model has a bill of $4,800, which is 40 times as high. Its total is $8,640. The small model saves $4,680 on one bill, and adds $11,520 for calls on another.</p><p>All this is for a call at $4. With another cost for a call, the result can change. You will try that in the exercise.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Cost of one right answer<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>You can also put the quality into the unit cost. Divide by the right answers only:</p><table class="clean">
+          <thead><tr><th>Who answers</th><th>One answer</th><th>One right answer</th></tr></thead>
+          <tbody>
+            <tr><td>Large model</td><td>2.00 cents</td><td>2.08 cents</td></tr>
+            <tr><td>Medium model</td><td>1.00 cent</td><td>1.06 cents</td></tr>
+            <tr><td>Small model</td><td>0.05 cents</td><td>0.06 cents</td></tr>
+            <tr><td>Small first</td><td>0.65 cents</td><td>0.70 cents</td></tr>
+          </tbody>
+        </table><p>Look carefully. The small model still looks the cheapest, by far. This number removes the wrong answers from the count, but it does not say what they do. So you need both: the cost of a right answer, and the cost of a mistake.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Where does "96 of 100" come from?<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>From a test. Somebody collects 100 real questions with their right answers. Each model answers them, and a person or a program counts. At Pellow these results are constructed. So are the share of customers who call, and the cost of a call.</p><p>Do not use these numbers for your company. Your questions are different, and so are your customers. How to build such a test is the subject of <a href="https://phoebefu6.github.io/learn-ai-evals-with-phoebe/">Learn Evals</a>. The customer team can count the calls.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The cheapest one that is good enough.</strong> The FinOps Foundation gives a rule for choosing: "The right model is the least expensive one that meets the quality bar for the task." A quality bar is the lowest result that you accept. The order matters. First you set the bar, and then you compare prices. Constructed Pellow Kitchens set it at 92 right answers of 100. The small model has 84. So it is out before anybody sees its bill of $120. Without a bar, that number would have won the meeting.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Three unit costs</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">First find the best way to answer for Pellow, when a call costs more or less. Then calculate three unit costs of your own. Bring your showback report, and the number of things that each team got.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 246" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four steps: predict and try the exercise, choose three units, divide the cost by the number, then answer the question what would make this number wrong.">
+        <defs>
+          <filter id="a3dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a3dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a3dB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a3dL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a3dN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a3dS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a3dSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="44" y="40" width="54" height="96" rx="11" fill="#CDE8D6"/><path d="M62.0 127 L80.0 127"/>
+          <g transform="translate(112 52) scale(1.0)"><circle cx="35" cy="35" r="23" fill="#CDE8D6"/><path d="M7.8 24.8 L3.2 23.1"/><path d="M18.3 11.3 L15.5 7.2"/><path d="M34.9 6.0 L34.9 1.0"/><path d="M51.1 10.9 L53.8 6.7"/><path d="M61.9 24.2 L66.5 22.3"/><path d="M35 35 L47 19" stroke-width="3"/></g>
+          <path d="M200 88 L246 88" marker-end="url(#a3dAr)"/>
+          <path d="M262 62 L286 62 L302 78 L302 114 L262 114 Z" fill="#CDE8D6"/><path d="M286 62 L286 78 L302 78"/><path d="M274 92 L290 92" stroke="#47594E" stroke-width="1.4"/>
+          <rect x="314" y="58" width="34" height="60" rx="11" fill="#CDE8D6"/><path d="M322.0 109 L340.0 109"/>
+          <rect x="360" y="66" width="48" height="44" rx="3" fill="#CDE8D6"/><circle cx="368" cy="74" r="2"/><circle cx="368" cy="102" r="2"/><circle cx="400" cy="74" r="2"/><circle cx="400" cy="102" r="2"/>
+          <path d="M424 88 L470 88" marker-end="url(#a3dAr)"/>
+          <path d="M490 46 L518 46 L534 62 L534 102 L490 102 Z" fill="#A9DDF3"/><path d="M518 46 L518 62 L534 62"/><path d="M502 76 L522 76" stroke="#47594E" stroke-width="1.4"/>
+          <path d="M492 114 L532 114" fill="none"/>
+          <path d="M491 124 L495 124 L501 130 L501 137 L491 137 Z" fill="#CDE8D6"/>
+          <path d="M507 124 L511 124 L517 130 L517 137 L507 137 Z" fill="#CDE8D6"/>
+          <path d="M523 124 L527 124 L533 130 L533 137 L523 137 Z" fill="#CDE8D6"/>
+          <path d="M544 46 L572 46 L588 62 L588 102 L544 102 Z" fill="#A9DDF3"/><path d="M572 46 L572 62 L588 62"/><path d="M556 76 L576 76" stroke="#47594E" stroke-width="1.4"/>
+          <path d="M546 114 L586 114" fill="none"/>
+          <path d="M545 124 L549 124 L555 130 L555 137 L545 137 Z" fill="#CDE8D6"/>
+          <path d="M561 124 L565 124 L571 130 L571 137 L561 137 Z" fill="#CDE8D6"/>
+          <path d="M577 124 L581 124 L587 130 L587 137 L577 137 Z" fill="#CDE8D6"/>
+          <path d="M598 46 L626 46 L642 62 L642 102 L598 102 Z" fill="#A9DDF3"/><path d="M626 46 L626 62 L642 62"/><path d="M610 76 L630 76" stroke="#47594E" stroke-width="1.4"/>
+          <path d="M600 114 L640 114" fill="none"/>
+          <path d="M599 124 L603 124 L609 130 L609 137 L599 137 Z" fill="#CDE8D6"/>
+          <path d="M615 124 L619 124 L625 130 L625 137 L615 137 Z" fill="#CDE8D6"/>
+          <path d="M631 124 L635 124 L641 130 L641 137 L631 137 Z" fill="#CDE8D6"/>
+          <path d="M662 88 L708 88" marker-end="url(#a3dAr)"/>
+          <g transform="translate(728 60) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CDE8D6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CDE8D6"/></g>
+          <g transform="translate(786 60) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CDE8D6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CDE8D6"/></g>
+        </g>
+        <text class="a3dL" x="112" y="178" text-anchor="middle">Predict, then try</text>
+        <text class="a3dS" x="112" y="196" text-anchor="middle">8 min</text>
+        <text class="a3dL" x="335" y="178" text-anchor="middle">Choose three units</text>
+        <text class="a3dS" x="335" y="196" text-anchor="middle">3 min</text>
+        <text class="a3dB" x="566" y="178" text-anchor="middle">Divide, with the formula</text>
+        <text class="a3dS" x="566" y="196" text-anchor="middle">7 min</text>
+        <text class="a3dL" x="779" y="178" text-anchor="middle">Ask for the doubt</text>
+        <text class="a3dS" x="779" y="196" text-anchor="middle">4 min</text>
+        <text class="a3dN" x="30" y="232">A unit cost with a known weakness is more useful than an exact number that nobody questions.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - three costs, three units, and one honest doubt for each</figcaption>
+    </figure>
+
+    <div id="fin-bench" data-mode="unit"></div>
+    <noscript><p>The exercise needs JavaScript. The figures above show its main result.</p></noscript>
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Predict, then try.</strong> Eight minutes. You know the totals for a call at $4. Before you click, write down which of the four ways has the lowest total at $3, and which one at $6. Then try both. If you were wrong, find the number that surprised you.</p>
+        <div class="prompt-box good"><span class="label">★ Bill and calls together, after you have tried</span>              Right   Bill   Calls   at $3   at $4   at $6
+Large          96    4,800     960   7,680   8,640  10,560
+Medium         94    2,400   1,440   6,720   8,160  11,040
+Small          84      120   3,840  11,640  15,480  23,160
+Small first    93    1,560   1,680   6,600   8,280  11,640
+
+Lowest at $3: small first.  At $4: medium.  At $6: large.
+The more a mistake costs, the more a good answer is worth.
+The differences at $3 and $4 are small. Other things count
+too, such as the days of work to build "small first".</div>
+      </div>
+      <div class="step">
+        <p><strong>Choose three units.</strong> Three minutes. Take one report, one use of AI, and one unit of the business, such as an order, a booking or a customer. If you have no AI yet, take a second report. Write each unit in words that a person outside your team understands.</p>
+      </div>
+      <div class="step">
+        <p><strong>Divide, and write the formula.</strong> Seven minutes. For each unit: the cost in a month, the number in a month, and the result. Write what is inside the cost. For AI, the sheet "Unit costs" in <a href="../starter/finops-workbook.xlsx" download>the workbook</a> calculates one answer, one right answer and the calls. Type your own numbers in the blue cells. On paper, three lines are enough.</p>
+        <div class="prompt-box good"><span class="label">★ Pellow's three unit costs, November</span>1  One morning stock report
+   $1,080 divided by 30 reports            = $36.00
+   Inside: the machine for the report only
+
+2  One answer of the help assistant, large model
+   $4,800 divided by 240,000 answers       = 2.00 cents
+   With calls at $4: $8,640 by 240,000     = 3.60 cents
+   Inside: the AI bill, then the AI bill and the calls
+
+3  One order
+   $29,046 divided by 70,000 orders        = 41 cents
+   Inside: the whole data and AI bill</div>
+      </div>
+      <div class="step">
+        <p><strong>Ask for the doubt.</strong> Four minutes. A partner reads your three numbers and asks, "What would make this number wrong?" Write one sentence under each. If you have no answer, you have found your homework.</p>
+        <div class="prompt-box good"><span class="label">★ What could make Pellow's numbers wrong</span>Report:  Two of the 30 reports may have been opened by nobody.
+         Then each report that was read costs more.
+Answer:  The test had 100 questions. Real customers may ask
+         harder ones. The $4 for a call is an estimate.
+Order:   In a month with few orders, the number goes up,
+         although nobody spent more.</div>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A number that decides nothing</span>Our AI costs $4 per million tokens.
+The new model costs $0.10.
+We can save more than 97% if we change.
+
+How many answers are right with the new model?
+What does a wrong answer cost, and who pays for it?</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 4</h2>
+      <span class="tag exercise">30 min</span>
+    </div>
+    <ol>
+      <li>Calculate the same three unit costs for a month half a year ago. Mark each one that went up.</li>
+      <li>Ask the customer team what one call or one complaint costs, and how many come after a wrong answer. An estimate is enough.</li>
+      <li>Look up the price of the AI model that you use today, for input and for output. Write the date next to it.</li>
+      <li>Show one unit cost to a person who uses the result. Ask, "Is it worth this to you?" Bring the answer to session 4.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and session 3 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">1 · The bill for your AI helper rose by 40% in a quarter. The number of answers rose by 80%. What do you tell the finance partner?</p>
+      <button class="qopt" type="button">A · The helper is out of control, so we must limit its use now</button>
+      <button class="qopt" type="button">B · The price of the model went up, so we should change the seller</button>
+      <button class="qopt" type="button">C · One answer is cheaper now. We also check that the answers are still right</button>
+      <button class="qopt" type="button">D · The bill follows the answers, so there is nothing to look at</button>
+      <p class="qwhy">The cost for each answer fell by about a fifth. That is good news, if the quality stayed the same. A lower unit cost can also come from a weaker model, so look at the test result too.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="0">
+      <p class="qtext">2 · A seller offers a model at a tenth of your price. In your test it has 88 right answers of 100, and your model has 95. What do you need before you decide?</p>
+      <button class="qopt" type="button">A · The lowest result you accept, and what one wrong answer costs</button>
+      <button class="qopt" type="button">B · The number of other companies that use the new model</button>
+      <button class="qopt" type="button">C · A longer list of models, so that you can compare more prices</button>
+      <button class="qopt" type="button">D · A discount from your present seller, as a second offer</button>
+      <p class="qwhy">The lower price is certain. The cost of seven more wrong answers in 100 is not, and it may be on the bill of another team. First set the bar. If both models pass it, compare the totals with the mistakes included.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">3 · Which unit helps the head of customer care most to judge the help assistant?</p>
+      <button class="qopt" type="button">A · Cost for one million tokens</button>
+      <button class="qopt" type="button">B · Cost for one hour of use</button>
+      <button class="qopt" type="button">C · Cost for one employee in customer care</button>
+      <button class="qopt" type="button">D · Cost for one question that was solved</button>
+      <p class="qwhy">It counts what the customer wanted. It goes up if the price rises, and also if more answers are wrong. The head of customer care knows what a solved question is, so they can say if it is worth the money.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Unit costs, with examples</span><span class="note">FinOps Foundation, read December 2026. A membership organisation that also sells training</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">The least expensive model that meets the bar</span><span class="note">FinOps Foundation, AI FinOps overview, updated 2 December 2026</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Prices for three sizes, and half price for a batch</span><span class="note">Price pages of Anthropic, OpenAI and Google, read 17 December 2026. They change often</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">All 12 results for models and calls</span><span class="note">Calculated in the page. A separate Python program gives the same results</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">How to test if answers are right</span><span class="note">In the course Learn Evals</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">How to make an answer cheaper</span><span class="note">In the courses Context Engineering and LLM Inference</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Pellow Kitchens, its test results and its calls</span><span class="note">Constructed for teaching. Measure your own</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Session 3 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>Cost divided by what people get</b><span>One report, one answer, one order.</span></div>
+      <div class="cheat-item"><b>A unit that users know</b><span>"One answer", and not "one million tokens".</span></div>
+      <div class="cheat-item"><b>Two prices for AI</b><span>Text in and text out. Output costs more.</span></div>
+      <div class="cheat-item"><b>The bar comes first</b><span>Then take the least expensive one that passes.</span></div>
+      <div class="cheat-item"><b>A mistake has a price</b><span>Add it, also if another team pays.</span></div>
+      <div class="cheat-item"><b>Write down the doubt</b><span>What would make this number wrong?</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>You know what the bill is for, who it belongs to, and what one unit costs. Now you can make it smaller. Session 4 is the main exercise: cut the waste, and keep every promise.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Session 3 of 6 · learn-finops-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="a2-who-spends-what.html">← Prev: Who spends what?</a> &nbsp;·&nbsp; <a href="a4-cut-waste-first.html">Next: Cut waste first →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/bill-data.js?v=1"></script>
+<script src="../assets/bill-live.js?v=1"></script>
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

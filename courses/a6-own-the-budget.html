@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 6 of 6. Forecast twelve months from what drives the cost, notice a problem in a day and not in a month, and explain the budget to finance in five minutes.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Own the budget - learn finops with phoebe">
+<meta property="og:description" content="Session 6 of 6. Forecast twelve months from what drives the cost, notice a problem in a day and not in a month, and explain the budget to finance in five minutes.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-finops-with-phoebe/courses/a6-own-the-budget.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-finops-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Own the budget - learn finops with phoebe">
+<meta name="twitter:description" content="Session 6 of 6. Forecast twelve months from what drives the cost, notice a problem in a day and not in a month, and explain the budget to finance in five minutes.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-finops-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Session 6 · Own the budget - learn finops with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-finops-with-phoebe</a> / Session 6 of 6</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">FinOps for Data &amp; AI Leaders · Session 6 of 6</div>
+    <h1>Own <span class="accent">the budget</span></h1>
+    <p class="sub">Finance asks for a number for next year. The usual answer is last year plus ten percent. Nobody can explain it, so nobody can defend it. Today you build a number from its causes. Then you set an alarm for the day when it goes wrong, and you practise the talk with the person who must approve it.</p>
+    <div class="chip-row">
+      <span class="chip level">🟠 Advanced-practical</span>
+      <span class="chip audience">Leaders who must defend a data or AI budget</span>
+      <span class="chip audience">No code needed</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1.6">0-3 · Welcome</span>
+      <span class="a2" style="flex:4">3-18 · Drivers, early alerts, the talk</span>
+      <span class="a3" style="flex:5">18-40 · Build-along: your budget and your pitch</span>
+      <span class="a4" style="flex:1.6">40-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where this session sits</h2>
+    </div>
+    <p class="lede">This is the last session, and it uses everything you have made: the bill map, the owners, the cost of one answer, the savings list and the commitment. The example is still <strong>Pellow Kitchens, a constructed meal-kit company</strong>. Its bill was $29,046 in November 2026. After the cuts it is $16,469 a month. A commitment, which is a promise to pay for some computing in every hour of a year, takes off $648 more. The company and its numbers are made up, and every month has 30 days. The AI prices are real, read on 17 December 2026.</p>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">Live = presented in the 45 minutes</span>
+      <span class="pill">Self-study = the full depth, after class</span>
+      <span class="pill">🔍 Every diagram zooms</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with.</strong> A 12-month budget that you can explain line by line, one alert with a name next to it, and a 5-minute pitch that you have already practised.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers forecast from drivers</span>
+      <h2>Ask what makes each line move</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">A driver is the thing that makes a cost go up or down. Some lines do not move at all. Some follow your customers. Some only grow. Put each line in one of these three groups, and the forecast becomes simple arithmetic.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 372" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: the budget for twelve months in three versions. All start near 16,700 dollars in December 2026. In November 2027 the low version reaches 17,745, the normal one 18,828 and the high one 20,319. The axis starts at 16,000. Right: three drivers. Fixed lines stay at 12,252, lines that follow orders grow from 2,495 to 3,453, storage grows from 1,867 to 2,874.">
+        <defs>
+          <filter id="a6aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a6aAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a6aB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a6aH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a6aL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a6aN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a6aS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a6aSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M80 50 L80 236 L466 236" fill="none"/>
+          <path d="M80 156.0 L454 156.0" fill="none" stroke="#DCEAE1"/>
+          <path d="M80 76.0 L454 76.0" fill="none" stroke="#DCEAE1"/>
+          <path d="M80 202.4 L114 192.8 L148 182.7 L182 172.0 L216 160.8 L250 149.0 L284 136.5 L318 123.3 L352 109.5 L386 94.9 L420 79.5 L454 63.2" fill="none"/>
+          <path d="M80 208.5 L114 205.4 L148 202.1 L182 198.7 L216 195.2 L250 191.5 L284 187.7 L318 183.7 L352 179.6 L386 175.3 L420 170.8 L454 166.2" fill="none" stroke-dasharray="6 5"/>
+          <path d="M80 205.4 L114 199.2 L148 192.7 L182 186.0 L216 179.0 L250 171.8 L284 164.3 L318 156.6 L352 148.6 L386 140.3 L420 131.8 L454 122.9" fill="none" stroke="#0B4A6B" stroke-width="5"/>
+          <circle cx="454" cy="63.2" r="5" fill="#CDE8D6"/>
+          <circle cx="454" cy="122.9" r="7" fill="#A9DDF3"/>
+          <circle cx="454" cy="166.2" r="5" fill="#FFFFFF"/>
+          <path d="M590 40 L590 306" fill="none" stroke-dasharray="6 5"/>
+          <rect x="620" y="50" width="60" height="46" rx="3" fill="#CDE8D6"/><circle cx="628" cy="58" r="2"/><circle cx="628" cy="88" r="2"/><circle cx="672" cy="58" r="2"/><circle cx="672" cy="88" r="2"/>
+          <g transform="translate(628 128) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#A9DDF3"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#A9DDF3"/></g>
+          <path d="M622 233 L622 277 C622 289 678 289 678 277 L678 233 Z" fill="#CDE8D6"/><ellipse cx="650.0" cy="233" rx="28.0" ry="9" fill="#FFFFFF"/>
+        </g>
+        <text class="a6aH" x="30" y="28">BUDGET FOR EACH MONTH, THREE VERSIONS</text>
+        <text class="a6aS" x="70" y="240" text-anchor="end">16,000</text>
+        <text class="a6aS" x="70" y="160" text-anchor="end">18,000</text>
+        <text class="a6aS" x="70" y="80" text-anchor="end">20,000</text>
+        <text class="a6aL" x="468" y="67">High: 20,319</text>
+        <text class="a6aB" x="468" y="127">Normal: 18,828</text>
+        <text class="a6aL" x="468" y="170">Low: 17,745</text>
+        <text class="a6aS" x="80" y="256" text-anchor="middle">Dec 2026</text>
+        <text class="a6aS" x="454" y="256" text-anchor="middle">Nov 2027</text>
+        <text class="a6aS" x="80" y="284">Orders each month: high +6%, normal +3%, low no growth.</text>
+        <text class="a6aS" x="80" y="302">The scale starts at 16,000, so the lines look steeper.</text>
+        <text class="a6aH" x="620" y="28">THREE DRIVERS, NORMAL YEAR</text>
+        <text class="a6aH" x="700" y="64">Fixed</text>
+        <text class="a6aS" x="700" y="82">machines, network</text>
+        <text class="a6aL" x="700" y="98">12,252 all year</text>
+        <text class="a6aB" x="700" y="144">Follows the orders</text>
+        <text class="a6aS" x="700" y="162">AI answers and labels</text>
+        <text class="a6aL" x="700" y="178">2,495 to 3,453</text>
+        <text class="a6aH" x="700" y="244">Only grows</text>
+        <text class="a6aS" x="700" y="262">storage, +4% a month</text>
+        <text class="a6aL" x="700" y="278">1,867 to 2,874</text>
+        <text class="a6aN" x="30" y="340">Constructed. The budget also has the commitment, minus 648 a month, and a reserve of 5% for surprises.</text>
+        <text class="a6aN" x="30" y="360">Only the growth of orders changes between the three versions.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - most of this bill is fixed, so more orders raise it only a little</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>The number, and where it comes from<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>Line</th><th>December 2026</th><th>November 2027</th></tr></thead>
+          <tbody>
+            <tr><td>Fixed: machines, network, support</td><td>$12,252</td><td>$12,252</td></tr>
+            <tr><td>AI models, follow the orders</td><td>$2,495</td><td>$3,453</td></tr>
+            <tr><td>Storage</td><td>$1,867</td><td>$2,874</td></tr>
+            <tr><td>Commitment for one year</td><td>-$648</td><td>-$648</td></tr>
+            <tr><td>Reserve of 5%</td><td>$798</td><td>$897</td></tr>
+            <tr><td><strong>Budget</strong></td><td><strong>$16,764</strong></td><td><strong>$18,828</strong></td></tr>
+            <tr><td>For each order</td><td>23 cents</td><td>19 cents</td></tr>
+          </tbody>
+        </table><p>The year comes to $212,838. The total grows every month, and the cost for each order falls every month. Both are true. Show them together, because the first one alone looks like bad news.</p><p>Now compare the quick way. Take the bill of November, times twelve, plus ten percent: $383,407. Nobody could say what the money is for, and all the waste would be approved for another year.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Three versions, not one<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>Version</th><th>Orders each month</th><th>The year</th><th>For each order in November 2027</th></tr></thead>
+          <tbody>
+            <tr><td>Low</td><td>no growth</td><td>$206,180</td><td>25 cents</td></tr>
+            <tr><td>Normal</td><td>+3%</td><td>$212,838</td><td>19 cents</td></tr>
+            <tr><td>High</td><td>+6%</td><td>$221,139</td><td>14 cents</td></tr>
+          </tbody>
+        </table><p>Look at the low version. The bill is a little smaller, but each order becomes more expensive. The fixed lines stay, storage still grows, and no new orders help to carry them. So a weak year needs a decision, and not only a smaller number.</p><p>The high version has a weak point too. It says that the same machines can serve twice as many orders. Is that true? Ask your engineers, and write the answer next to the number.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Write down what you assumed<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>An assumption is something that you treat as true, but cannot know. Pellow has four: orders grow by 3% a month, storage by 4%, the machines stay the same size, and the AI prices stay the same.</p><p>The last one is not safe. Google's price page of December 2026 lists Gemini 3.8 Flash at $0.75 for a million input tokens until 31 December, and at $1.50 after that. A token is a short piece of text, and AI models charge for each one. Pellow does not use this model. But if its own AI price doubled on the first day, the year would cost about $37,000 more. The reserve of 5% is about $10,000. It would not be enough.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>A price with an end date.</strong> The Gemini price above is a real one, from a public page. The FinOps Foundation says about AI: "Models are released and repriced often." Sometimes this is good for you, because a new model does the same work for less. Sometimes a low price is only for the start. Both can happen in the middle of your budget year. So write the date next to every AI price in your budget, and read the price page again every three months.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers notice it early</span>
+      <h2>A problem on day 9 should not wait for day 30</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">Even a good budget meets a bad day. A fault in a program can ask an AI model the same question again and again. The bill grows while everybody sleeps. What counts now is how soon a person hears about it.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 356" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Extra cost of one fault during a month. The fault starts on day 9 and adds 720 dollars a day. A daily alert comes on day 10, after at most 1,440 dollars. An alert at 80 percent of the budget comes on day 16, after 5,760. If nobody looks until the month ends, the extra cost is 15,840 dollars.">
+        <defs>
+          <filter id="a6bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="12" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a6bAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a6bB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a6bH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a6bL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a6bN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a6bR { font: 800 11px Inter, sans-serif; fill: #991B1B; }
+          .a6bS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+          .a6bV { font: 800 18px Inter, sans-serif; fill: #14532D; }
+        </style>
+        <g filter="url(#a6bSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M258 266 L830 110.8 L830 266 Z" fill="#FEF2F2"/>
+          <path d="M258 266 L310 251.9 L310 266 Z" fill="#A9DDF3"/>
+          <path d="M50 266 L850 266" fill="none"/>
+          <circle cx="258" cy="266" r="7" fill="#FEF2F2"/>
+          <g transform="translate(286 54) scale(1.0)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#A9DDF3"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <path d="M310 112 L310 245.9" fill="none" stroke-dasharray="6 5"/>
+          <g transform="translate(442 54) scale(1.0)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#CDE8D6"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <path d="M466 112 L466 203.6" fill="none" stroke-dasharray="6 5"/>
+          <g transform="translate(796 28) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#FEF2F2"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#FEF2F2"/></g>
+        </g>
+        <text class="a6bH" x="30" y="28">EXTRA COST OF ONE FAULT, DAY BY DAY</text>
+        <text class="a6bS" x="76" y="286" text-anchor="middle">1</text>
+        <text class="a6bS" x="180" y="286" text-anchor="middle">5</text>
+        <text class="a6bS" x="310" y="286" text-anchor="middle">10</text>
+        <text class="a6bS" x="466" y="286" text-anchor="middle">16</text>
+        <text class="a6bS" x="570" y="286" text-anchor="middle">20</text>
+        <text class="a6bS" x="700" y="286" text-anchor="middle">25</text>
+        <text class="a6bS" x="830" y="286" text-anchor="middle">30</text>
+        <text class="a6bS" x="76" y="304">day of the month</text>
+        <text class="a6bR" x="246" y="236" text-anchor="end">The fault starts,</text>
+        <text class="a6bS" x="246" y="252" text-anchor="end">720 extra each day</text>
+        <text class="a6bB" x="340" y="72">Daily alert</text>
+        <text class="a6bV" x="340" y="92">1,440</text>
+        <text class="a6bL" x="496" y="72">Alert at 80%</text>
+        <text class="a6bV" x="496" y="92">5,760</text>
+        <text class="a6bR" x="786" y="52" text-anchor="end">Nobody looks</text>
+        <text class="a6bV" x="786" y="74" text-anchor="end">15,840</text>
+        <text class="a6bN" x="30" y="328">Constructed. The help assistant asks each question ten times. A usual day costs 549, and now a day costs 1,269.</text>
+        <text class="a6bN" x="30" y="346">The daily alert rings when one day costs more than 1.5 times a usual day.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - the same fault costs eleven times as much when nobody looks</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Two alerts, two jobs<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>Alert</th><th>Finds</th><th>At Pellow</th></tr></thead>
+          <tbody>
+            <tr><td>Budget: 80% of the month is used</td><td>Slow growth</td><td>Comes on day 25 in a normal month, and on day 16 with the fault</td></tr>
+            <tr><td>Daily: one day is much higher than usual</td><td>A sudden fault</td><td>Comes on day 10</td></tr>
+          </tbody>
+        </table><p>You need both. The budget alert cannot see that 80% on day 16 is early. It only sees the total. The daily alert cannot see slow growth, because each day looks like the day before.</p><p>The numbers also arrive late. Amazon writes that its "AWS Budgets information is updated up to three times a day." Its tool for unusual costs is slower: "it can take up to 24 hours to detect an anomaly after a usage occurs." So plan for a day of delay.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>An alert does not stop the spending<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Many leaders think that a budget is a limit. Usually it is only a message. Google says it clearly: "Setting an alerts-only budget doesn't automatically cap Google Cloud or Google Maps Platform usage or spending."</p><p>So the message needs a person. Write three things next to each alert: who gets it, what they may do without asking, and who they call if that is not enough. An alert that goes to a shared mailbox goes to nobody. An alert that goes to a person without permission only makes them nervous.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Should it stop by itself?<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Some services can stop when a limit is reached. This is a hard stop. It protects the money, and it can break a promise. A hard stop on the help assistant on day 16 would leave customers without answers for half a month.</p><p>Use hard stops where nobody is waiting: tests, trials, a new project in its first weeks. But take care there too. A test that stops in the middle can lose its work. For everything that customers or kitchens depend on, send an alert to a person.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The alert that reached a person.</strong> At constructed Pellow Kitchens, the fault came on a Tuesday. On Wednesday morning, the person who runs the help assistant got a message: "Yesterday cost 2.3 times a usual day." The rule said that they may switch the assistant back to the version of last week. They did it before lunch, and then told the head of data. The extra cost stayed below $1,440. Three months before, the same message would have gone to a mailbox that nobody opened.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers the talk with finance</span>
+      <h2>One page, five answers, no technical words</h2>
+      <span class="tag concept">5 min live</span>
+    </div>
+    <p class="lede">The finance partner does not need to know what a warehouse is. They need to know if they can trust your number. Give them one page with five short answers. Then be quiet and let them ask.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 358" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A page between two people, the head of data and the finance partner. The page has five answers: what changed, what we did, what we ask for, what could go wrong, and what we will not cut. The finance partner asks what they get for it. The head of data answers: 19 cents for each order, down from 23.">
+        <defs>
+          <filter id="a6cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="13" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a6cAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a6cB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a6cH { font: 800 12px Inter, sans-serif; fill: #14261C; }
+          .a6cI { font: 400 11px Inter, sans-serif; fill: #14261C; }
+          .a6cL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a6cN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a6cS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a6cSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M44 50 L202 50 Q212 50 212 60 L212 102 Q212 112 202 112 L72 112 L54 126 L56 112 L44 112 Q34 112 34 102 L34 60 Q34 50 44 50 Z" fill="#EDF8FD"/>
+          <g transform="translate(58 136) scale(1.3)"><circle cx="22" cy="14" r="12" fill="#A9DDF3"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#A9DDF3"/></g>
+          <path d="M690 50 L840 50 Q850 50 850 60 L850 102 Q850 112 840 112 L718 112 L700 126 L702 112 L690 112 Q680 112 680 102 L680 60 Q680 50 690 50 Z" fill="#FFFFFF"/>
+          <g transform="translate(706 136) scale(1.3)"><circle cx="22" cy="14" r="12" fill="#CDE8D6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CDE8D6"/></g>
+          <path d="M240 34 L628 34 L650 56 L650 306 L240 306 Z" fill="#FFFFFF"/>
+          <path d="M628 34 L628 56 L650 56" fill="none"/>
+          <circle cx="264" cy="66" r="8" fill="#CDE8D6"/>
+          <circle cx="264" cy="116" r="8" fill="#CDE8D6"/>
+          <circle cx="264" cy="166" r="8" fill="#A9DDF3"/>
+          <circle cx="264" cy="216" r="8" fill="#CDE8D6"/>
+          <circle cx="264" cy="266" r="8" fill="#CDE8D6"/>
+        </g>
+        <text class="a6cI" x="46" y="70.0">19 cents for each order in</text>
+        <text class="a6cI" x="46" y="85.0">November 2027, down from</text>
+        <text class="a6cI" x="46" y="100.0">23.</text>
+        <text class="a6cB" x="87" y="246" text-anchor="middle">Head of data</text>
+        <text class="a6cI" x="692" y="77.5">What do we get for this</text>
+        <text class="a6cI" x="692" y="92.5">money?</text>
+        <text class="a6cL" x="735" y="246" text-anchor="middle">Finance partner</text>
+        <text class="a6cH" x="286" y="64">What changed</text>
+        <text class="a6cS" x="286" y="82">The bill doubled. 15% of that was more business.</text>
+        <text class="a6cH" x="286" y="114">What we did</text>
+        <text class="a6cS" x="286" y="132">12,577 a month less, with 12.5 days of work.</text>
+        <text class="a6cB" x="286" y="164">What we ask for</text>
+        <text class="a6cS" x="286" y="182">212,838 for the year, with a 5% reserve.</text>
+        <text class="a6cH" x="286" y="214">What could go wrong</text>
+        <text class="a6cS" x="286" y="232">An AI price rises, or storage grows faster.</text>
+        <text class="a6cH" x="286" y="264">What we will not cut</text>
+        <text class="a6cS" x="286" y="282">Dashboards for four teams, the order data.</text>
+        <text class="a6cN" x="30" y="344">Constructed numbers. Every line is one short sentence, and every line has a page behind it.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - five answers on one page, in the words of the business</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Say it in orders and promises<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <table class="clean">
+          <thead><tr><th>Do not say</th><th>Say</th></tr></thead>
+          <tbody>
+            <tr><td>"We reduced compute by 40%"</td><td>"We stopped machines that ran at night for nobody"</td></tr>
+            <tr><td>"We need the larger model"</td><td>"94 of 100 answers are right, and wrong answers cause phone calls"</td></tr>
+            <tr><td>"Storage grows by 4%"</td><td>"We keep audit logs for 12 months, because the auditors ask for them"</td></tr>
+            <tr><td>"The budget is $18,828"</td><td>"Each order costs 19 cents, and it was 41 cents before"</td></tr>
+          </tbody>
+        </table><p>Bring the bad news yourself. If you name two things that could go wrong, they believe the rest. If they find one that you did not name, they doubt all of it. More about difficult listeners is in <a href="https://phoebefu6.github.io/learn-stakeholder-management-with-phoebe/">Stakeholder Management</a>.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode live">Live</span>Thirty minutes each month<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>A budget that you open once a year is old after six weeks. Meet for thirty minutes each month: the head of data, the finance partner, and the owner of the largest line. Ask four questions.</p><table class="clean">
+          <thead><tr><th>Question</th><th>Minutes</th></tr></thead>
+          <tbody>
+            <tr><td>What is different from the budget, and why?</td><td>10</td></tr>
+            <tr><td>Is there a line without an owner?</td><td>5</td></tr>
+            <tr><td>Which cut did we promise, and is it done?</td><td>10</td></tr>
+            <tr><td>What is coming that will change the number?</td><td>5</td></tr>
+          </tbody>
+        </table><p>The answer to the first question is always a driver: more orders, a new price, a machine left on. Write one line for each meeting. How to do this for a whole list of projects is in <a href="https://phoebefu6.github.io/learn-data-pmo-with-phoebe/">Data PMO</a>.</p>
+      </div>
+    </details>
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>When you need more money<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Sometimes the right answer is a higher budget. FinOps, the work of managing this cost together with finance, does not mean that you always spend less. If a better answer for customers costs $1,000 more and prevents $3,000 of phone calls, ask for it.</p><p>Keep that request separate from the budget. The budget keeps today's promises. A new idea needs its own page, with its own benefit and its own risk. How to write it is in <a href="https://phoebefu6.github.io/learn-business-cases-roi-with-phoebe/">Business Cases &amp; ROI</a>.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Five minutes, and one good question.</strong> At constructed Pellow Kitchens, the head of data brought one page to the budget meeting. They did not open a presentation. The finance partner read it and asked, "What happens if orders do not grow?" The head of data had the low version ready: "The year costs $206,180, and each order gets more expensive. In that case, we look at the fixed machines again in March." The budget was approved with that date in it. The question was not an attack. It was the reason for making three versions.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along</span>
+      <h2>Your budget and your pitch</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">You need your bill map, your savings list and your commitment decision. If you have no numbers of your own yet, use Pellow's and practise the talk. Everything here works on paper.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four steps: change one cell in Pellow&#x27;s budget, build your own from three drivers, write one alert with a name, and give your pitch to a partner who plays finance.">
+        <defs>
+          <filter id="a6dSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="14" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+          <marker id="a6dAr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#14261C" stroke-width="1.6" stroke-linecap="round"/></marker>
+        </defs>
+        <style>
+          .a6dB { font: 800 12px Inter, sans-serif; fill: #0B4A6B; }
+          .a6dI { font: 400 11px Inter, sans-serif; fill: #14261C; }
+          .a6dL { font: 600 12px Inter, sans-serif; fill: #14261C; }
+          .a6dN { font: 400 12px Inter, sans-serif; fill: #47594E; }
+          .a6dS { font: 400 11px Inter, sans-serif; fill: #47594E; }
+        </style>
+        <g filter="url(#a6dSk)" fill="none" stroke="#14261C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="40" y="50" width="34" height="26" rx="6" fill="#FFFFFF"/>
+          <rect x="78" y="50" width="34" height="26" rx="6" fill="#A9DDF3"/>
+          <rect x="116" y="50" width="34" height="26" rx="6" fill="#FFFFFF"/>
+          <rect x="40" y="80" width="34" height="26" rx="6" fill="#CDE8D6"/>
+          <rect x="78" y="80" width="34" height="26" rx="6" fill="#CDE8D6"/>
+          <rect x="116" y="80" width="34" height="26" rx="6" fill="#CDE8D6"/>
+          <path d="M170 80 L218 80" marker-end="url(#a6dAr)"/>
+          <rect x="238" y="60" width="52" height="40" rx="3" fill="#CDE8D6"/><circle cx="246" cy="68" r="2"/><circle cx="246" cy="92" r="2"/><circle cx="282" cy="68" r="2"/><circle cx="282" cy="92" r="2"/>
+          <g transform="translate(302 46) scale(0.95)"><circle cx="22" cy="14" r="12" fill="#A9DDF3"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#A9DDF3"/></g>
+          <path d="M358 63 L358 97 C358 109 404 109 404 97 L404 63 Z" fill="#CDE8D6"/><ellipse cx="381.0" cy="63" rx="23.0" ry="9" fill="#FFFFFF"/>
+          <path d="M424 80 L472 80" marker-end="url(#a6dAr)"/>
+          <g transform="translate(492 52) scale(1.0)"><path d="M6 40 C12 34 10 22 12 16 C14 7 19 5 24 5 C29 5 34 7 36 16 C38 22 36 34 42 40 Z" fill="#A9DDF3"/><path d="M18 45 C20 51 28 51 30 45"/><path d="M24 5 L24 1"/></g>
+          <g transform="translate(552 46) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CDE8D6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CDE8D6"/></g>
+          <path d="M614 80 L662 80" marker-end="url(#a6dAr)"/>
+          <g transform="translate(682 74) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#A9DDF3"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#A9DDF3"/></g>
+          <path d="M738 34 L788 34 Q798 34 798 44 L798 60 Q798 70 788 70 L766 70 L748 84 L750 70 L738 70 Q728 70 728 60 L728 44 Q728 34 738 34 Z" fill="#FFFFFF"/>
+          <g transform="translate(802 74) scale(1.0)"><circle cx="22" cy="14" r="12" fill="#CDE8D6"/><path d="M2 64 C2 40 12 32 22 32 C32 32 42 40 42 64 Z" fill="#CDE8D6"/></g>
+        </g>
+        <text class="a6dL" x="95" y="178" text-anchor="middle">Change one cell</text>
+        <text class="a6dS" x="95" y="196" text-anchor="middle">5 min</text>
+        <text class="a6dL" x="321" y="178" text-anchor="middle">Three drivers of your own</text>
+        <text class="a6dS" x="321" y="196" text-anchor="middle">7 min</text>
+        <text class="a6dL" x="546" y="178" text-anchor="middle">An alert with a name</text>
+        <text class="a6dS" x="546" y="196" text-anchor="middle">4 min</text>
+        <text class="a6dI" x="740" y="56.0">Why?</text>
+        <text class="a6dB" x="764" y="178" text-anchor="middle">A pitch in pairs</text>
+        <text class="a6dS" x="764" y="196" text-anchor="middle">6 min</text>
+        <text class="a6dN" x="30" y="236">The last step is the important one. A budget that you cannot say aloud is not ready.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - change one cell, build your own, name a person, say it aloud</figcaption>
+    </figure>
+
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Change one blue cell.</strong> Five minutes. Open the sheet "Budget" in <a href="../starter/finops-workbook.xlsx" download>the workbook</a>. Read the rows from top to bottom. First guess: if orders grow by 6% a month and not by 3%, how much more does the year cost? Then change the cell and look at the total and at the cost for each order. On paper: take the AI line of $2,422, and multiply it by 1.06 for each month.</p>
+        <div class="prompt-box good"><span class="label">★ What happens, after you have tried</span>Growth of orders        3% a month      6% a month
+The year                  212,838         221,139
+November 2027              18,828          20,319
+For each order, Nov         0.189           0.144
+
+Growth is twice as high. The year costs only 4% more,
+because most of this bill does not follow the orders.</div>
+      </div>
+      <div class="step">
+        <p><strong>Build your own from three drivers.</strong> Seven minutes. Put each large line of your bill in one group: fixed, follows something, only grows. For the second group, name what it follows: orders, users, questions. Write this month, a growth for each month, and the number in twelve months. Add a reserve. Then write every assumption in one sentence.</p>
+        <div class="prompt-box good"><span class="label">★ Pellow's drivers and assumptions</span>Group          This month   Driver             In 12 months
+Fixed              12,252   nothing                  12,252
+Follows             2,422   orders, +3%               3,453
+Only grows          1,795   storage, +4%              2,874
+Commitment           -648   until November 2027        -648
+Reserve 5%                                              897
+Total                                                18,828
+
+We assume: orders grow by 3% a month. AI prices stay as on
+17 December 2026. The same machines can serve 100,000 orders.</div>
+      </div>
+      <div class="step">
+        <p><strong>Write one alert with a name.</strong> Four minutes. Divide your month by 30. This is a usual day. Choose the amount at which somebody must look. Then write who gets the message, what they may do alone, and what they may never do alone.</p>
+        <div class="prompt-box good"><span class="label">★ Pellow's alert</span>Rings when     one day costs more than 824
+               (1.5 times a usual day of 549)
+Goes to        the person who runs the help assistant
+               if away: the head of data
+May do alone   go back to the version of last week,
+               stop any test
+Must ask       before switching off the help assistant
+               or the morning stock report
+Also           tell finance on the same day</div>
+      </div>
+      <div class="step">
+        <p><strong>Give your pitch.</strong> Six minutes, in pairs. Speak for two minutes about your own page. Your partner plays finance, asks one hard question, and gives points. Then change roles. At home, practise the full five minutes. Our scoring sheet is constructed for this exercise. It is not a standard.</p>
+        <div class="prompt-box good"><span class="label">★ Scoring sheet for the partner, 0 to 2 points each</span>0 = missing    1 = there, but not clear    2 = clear
+
+They said what changed, and why                      __
+They gave one number for the year                    __
+They used a cost for each order, user or answer      __
+They named a risk before I asked                     __
+They said what they will not cut                     __
+
+8 or more: ready for finance.
+Below 8: repair the line with the lowest points first.</div>
+      </div>
+    </div>
+
+    <div class="prompt-box bad"><span class="label">A budget that nobody can defend</span>Last year plus 10%.
+Cloud costs are difficult to predict.
+Alerts go to the team mailbox.
+
+What makes the number grow?
+Who looks at it on Monday?
+What do we get for the money?</div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>After the pitch</h2>
+      <span class="tag exercise">60 min</span>
+    </div>
+    <ol>
+      <li>Week 1: show your page to the real finance partner. Ask, "Which number do you trust least?" Repair that one first.</li>
+      <li>Week 2: switch on the alert. Set it very low for one day, so that it rings. Check that the right person gets it and knows what they may do.</li>
+      <li>Week 3: hold the first meeting of thirty minutes with the four questions. Put the next eleven in the calendar.</li>
+      <li>Week 4: write the real cost of the month next to the budget. If it differs by more than the reserve, find the driver and correct the assumption.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and session 6 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="1">
+      <p class="qtext">1 · Orders stay the same for a year. Your budget falls a little, but the cost for each order goes up. What do you tell finance?</p>
+      <button class="qopt" type="button">A · The budget is lower, so there is nothing to discuss</button>
+      <button class="qopt" type="button">B · Fewer orders than planned carry the same fixed costs, so we review them</button>
+      <button class="qopt" type="button">C · The forecast is wrong, because both must fall together</button>
+      <button class="qopt" type="button">D · We need more orders, so this is a question for sales</button>
+      <p class="qwhy">Both numbers are right. Fixed machines cost the same when orders are lower than planned. If finance hears it from you, with a date for a review, it is good planning. If they find it later, it looks hidden.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">2 · A fault makes the AI bill rise on day 9. You have one alert, at 80% of the monthly budget. Why is this not enough?</p>
+      <button class="qopt" type="button">A · Because alerts at 80% are always sent too late to finance</button>
+      <button class="qopt" type="button">B · Because the budget should have had a larger reserve</button>
+      <button class="qopt" type="button">C · Because it looks at the total, and not at a strange day</button>
+      <button class="qopt" type="button">D · Because only a hard stop can protect a budget</button>
+      <p class="qwhy">At Pellow it rings on day 16, after $5,760. An alert on one unusual day rings on day 10. You still need the first one, for slow growth. A hard stop would save money, but it could also leave customers without answers.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">3 · Finance asks, "Can you do it for 10% less?" What is the best answer?</p>
+      <button class="qopt" type="button">A · "Yes", and then look for the money later</button>
+      <button class="qopt" type="button">B · "No", because the budget is already correct</button>
+      <button class="qopt" type="button">C · "Only if another team gives up some budget"</button>
+      <button class="qopt" type="button">D · "Here is what would stop, and who would notice"</button>
+      <p class="qwhy">It turns a number into a choice. Finance can then decide with you if the promise is worth the money. A quick yes means that something will break without warning. A plain no ends the talk.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">The budget and its three versions</span><span class="note">Calculated by us from the constructed workbook, sheet Budget. You can repeat it by changing one cell</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">A price that doubles</span><span class="note">Google, Gemini API prices, read 17 December 2026</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">AI models change price often</span><span class="note">FinOps Foundation, AI overview, updated 2 December 2026. It also sells training</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">A budget alert does not stop spending</span><span class="note">Google Cloud, budgets and alerts, read December 2026</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Updates three times a day, and up to 24 hours</span><span class="note">Amazon Web Services, Budgets and anomaly detection, read December 2026</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">The alert example, days 9, 10, 16 and 30</span><span class="note">Calculated by us from the constructed bill</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Requests for new money, and persuading people</span><span class="note">In Business Cases &amp; ROI and in Stakeholder Management</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Pellow Kitchens, its stories and the scoring sheet</span><span class="note">Constructed for teaching</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Session 6 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>Three drivers</b><span>Fixed, follows something, only grows.</span></div>
+      <div class="cheat-item"><b>Three versions</b><span>Low, normal, high. Change the growth.</span></div>
+      <div class="cheat-item"><b>Write the assumptions</b><span>With a date next to every AI price.</span></div>
+      <div class="cheat-item"><b>Two alerts</b><span>One for the month, one for a strange day.</span></div>
+      <div class="cheat-item"><b>A name on each alert</b><span>And what they may do without asking.</span></div>
+      <div class="cheat-item"><b>Cost for each order</b><span>The number that finance understands.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Where next</span>
+    <p>You started with a bill that nobody could explain. You now have a budget that you can defend. Where next? If you want money for a new idea, go to <a href="https://phoebefu6.github.io/learn-business-cases-roi-with-phoebe/">Business Cases &amp; ROI</a>. If AI models are your largest line, <a href="https://phoebefu6.github.io/learn-llm-inference-with-phoebe/">LLM Inference</a> shows how to make them cheaper to run. If you must decide who pays for data in the whole company, read <a href="https://phoebefu6.github.io/learn-data-strategy-with-phoebe/">Data Strategy</a>.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Session 6 of 6 · learn-finops-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="a5-commit-or-stay-flexible.html">← Prev: Commit, or stay flexible?</a> &nbsp;·&nbsp; <a href="../index.html">Course home</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+month,service,resource,team_tag,quantity,unit,unit_price,cost
+2026-06,Warehouse,wh-kitchen-am,Operations,216,unit-hour,3.0,648.00
+2026-06,Warehouse,job-stock-refresh,,180,unit-hour,3.0,540.00
+2026-06,Warehouse,pipe-orders,Shared,720,unit-hour,3.0,2160.00
+2026-06,Warehouse,wh-dashboards,Shared,800,unit-hour,3.0,2400.00
+2026-06,Warehouse,wh-campaigns,Marketing,352,unit-hour,3.0,1056.00
+2026-06,Warehouse,wh-test,,264,unit-hour,3.0,792.00
+2026-06,Machine learning,ml-notebook-gpu,Data,264,hour,2.5,660.00
+2026-06,Storage,store-live,Data,35000,GB-month,0.023,805.00
+2026-06,Storage,store-copies,,20000,GB-month,0.023,460.00
+2026-06,Storage,store-logs,,15000,GB-month,0.023,345.00
+2026-06,Network,net-main,Shared,800,dollar,1,800.00
+2026-06,Security,sec-monitoring,Shared,1000,dollar,1,1000.00
+2026-06,Support,support-plan,Shared,1300,dollar,1,1300.00
+2026-06,AI models,ai-review-labels,Marketing,300000,review,0.0044,1320.00
+2026-07,Warehouse,wh-kitchen-am,Operations,216,unit-hour,3.0,648.00
+2026-07,Warehouse,job-stock-refresh,,180,unit-hour,3.0,540.00
+2026-07,Warehouse,pipe-orders,Shared,720,unit-hour,3.0,2160.00
+2026-07,Warehouse,wh-dashboards,Shared,800,unit-hour,3.0,2400.00
+2026-07,Warehouse,wh-campaigns,Marketing,352,unit-hour,3.0,1056.00
+2026-07,Warehouse,wh-test,,528,unit-hour,3.0,1584.00
+2026-07,Machine learning,ml-notebook-gpu,Data,264,hour,2.5,660.00
+2026-07,Storage,store-live,Data,36000,GB-month,0.023,828.00
+2026-07,Storage,store-copies,,25000,GB-month,0.023,575.00
+2026-07,Storage,store-logs,,17000,GB-month,0.023,391.00
+2026-07,Network,net-main,Shared,820,dollar,1,820.00
+2026-07,Security,sec-monitoring,Shared,1000,dollar,1,1000.00
+2026-07,Support,support-plan,Shared,1300,dollar,1,1300.00
+2026-07,AI models,ai-review-labels,Marketing,320000,review,0.0044,1408.00
+2026-08,Warehouse,wh-kitchen-am,Operations,252,unit-hour,3.0,756.00
+2026-08,Warehouse,job-stock-refresh,,180,unit-hour,3.0,540.00
+2026-08,Warehouse,pipe-orders,Shared,720,unit-hour,3.0,2160.00
+2026-08,Warehouse,wh-dashboards,Shared,820,unit-hour,3.0,2460.00
+2026-08,Warehouse,wh-campaigns,Marketing,352,unit-hour,3.0,1056.00
+2026-08,Warehouse,wh-test,,1440,unit-hour,3.0,4320.00
+2026-08,Machine learning,ml-notebook-gpu,Data,264,hour,2.5,660.00
+2026-08,Storage,store-live,Data,37000,GB-month,0.023,851.00
+2026-08,Storage,store-copies,,30000,GB-month,0.023,690.00
+2026-08,Storage,store-logs,,19000,GB-month,0.023,437.00
+2026-08,Network,net-main,Shared,840,dollar,1,840.00
+2026-08,Security,sec-monitoring,Shared,1000,dollar,1,1000.00
+2026-08,Support,support-plan,Shared,1300,dollar,1,1300.00
+2026-08,AI models,ai-help-assistant,Customer care,80000,answer,0.02,1600.00
+2026-08,AI models,ai-review-labels,Marketing,340000,review,0.0044,1496.00
+2026-09,Warehouse,wh-kitchen-am,Operations,288,unit-hour,3.0,864.00
+2026-09,Warehouse,job-stock-refresh,,720,unit-hour,3.0,2160.00
+2026-09,Warehouse,pipe-orders,Shared,720,unit-hour,3.0,2160.00
+2026-09,Warehouse,wh-dashboards,Shared,840,unit-hour,3.0,2520.00
+2026-09,Warehouse,wh-campaigns,Marketing,352,unit-hour,3.0,1056.00
+2026-09,Warehouse,wh-test,,1440,unit-hour,3.0,4320.00
+2026-09,Machine learning,ml-notebook-gpu,Data,720,hour,2.5,1800.00
+2026-09,Storage,store-live,Data,38000,GB-month,0.023,874.00
+2026-09,Storage,store-copies,,35000,GB-month,0.023,805.00
+2026-09,Storage,store-logs,,21000,GB-month,0.023,483.00
+2026-09,Network,net-main,Shared,860,dollar,1,860.00
+2026-09,Security,sec-monitoring,Shared,1100,dollar,1,1100.00
+2026-09,Support,support-plan,Shared,1300,dollar,1,1300.00
+2026-09,Machine learning,exp-cluster-7,,720,hour,2.0,1440.00
+2026-09,AI models,ai-help-assistant,Customer care,140000,answer,0.02,2800.00
+2026-09,AI models,ai-review-labels,Marketing,360000,review,0.0044,1584.00
+2026-10,Warehouse,wh-kitchen-am,Operations,324,unit-hour,3.0,972.00
+2026-10,Warehouse,job-stock-refresh,,720,unit-hour,3.0,2160.00
+2026-10,Warehouse,pipe-orders,Shared,720,unit-hour,3.0,2160.00
+2026-10,Warehouse,wh-dashboards,Shared,860,unit-hour,3.0,2580.00
+2026-10,Warehouse,wh-campaigns,Marketing,352,unit-hour,3.0,1056.00
+2026-10,Warehouse,wh-test,,1440,unit-hour,3.0,4320.00
+2026-10,Machine learning,ml-notebook-gpu,Data,720,hour,2.5,1800.00
+2026-10,Storage,store-live,Data,39000,GB-month,0.023,897.00
+2026-10,Storage,store-copies,,40000,GB-month,0.023,920.00
+2026-10,Storage,store-logs,,23000,GB-month,0.023,529.00
+2026-10,Network,net-main,Shared,880,dollar,1,880.00
+2026-10,Security,sec-monitoring,Shared,1100,dollar,1,1100.00
+2026-10,Support,support-plan,Shared,1300,dollar,1,1300.00
+2026-10,Machine learning,exp-cluster-7,,720,hour,2.0,1440.00
+2026-10,AI models,ai-help-assistant,Customer care,200000,answer,0.02,4000.00
+2026-10,AI models,ai-review-labels,Marketing,380000,review,0.0044,1672.00
+2026-11,Warehouse,wh-kitchen-am,Operations,360,unit-hour,3.0,1080.00
+2026-11,Warehouse,job-stock-refresh,,720,unit-hour,3.0,2160.00
+2026-11,Warehouse,pipe-orders,Shared,720,unit-hour,3.0,2160.00
+2026-11,Warehouse,wh-dashboards,Shared,880,unit-hour,3.0,2640.00
+2026-11,Warehouse,wh-campaigns,Marketing,352,unit-hour,3.0,1056.00
+2026-11,Warehouse,wh-test,,1440,unit-hour,3.0,4320.00
+2026-11,Machine learning,ml-notebook-gpu,Data,720,hour,2.5,1800.00
+2026-11,Storage,store-live,Data,40000,GB-month,0.023,920.00
+2026-11,Storage,store-copies,,45000,GB-month,0.023,1035.00
+2026-11,Storage,store-logs,,25000,GB-month,0.023,575.00
+2026-11,Network,net-main,Shared,900,dollar,1,900.00
+2026-11,Security,sec-monitoring,Shared,1100,dollar,1,1100.00
+2026-11,Support,support-plan,Shared,1300,dollar,1,1300.00
+2026-11,Machine learning,exp-cluster-7,,720,hour,2.0,1440.00
+2026-11,AI models,ai-help-assistant,Customer care,240000,answer,0.02,4800.00
+2026-11,AI models,ai-review-labels,Marketing,400000,review,0.0044,1760.00
